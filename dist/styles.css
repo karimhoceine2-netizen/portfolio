@@ -245,6 +245,22 @@ a.row:hover .r-go { transform: translate(4px, -4px); }
 .scrub { font: 500 clamp(26px, 3.1vw, 46px)/1.18 var(--sans); letter-spacing: -0.03em; }
 .scrub .w { color: #85847f; transition: color 0.3s; } /* unlit still 3.2:1 for large text */
 .scrub .w.lit { color: var(--ink); }
+.sub-link { white-space: nowrap; font-weight: 500; text-underline-offset: 4px; }
+.about-side { position: sticky; top: 96px; align-self: start; }
+.about-name { font: 500 clamp(22px, 2vw, 30px)/1.1 var(--sans); letter-spacing: -0.03em; margin-top: 20px; }
+.about-role { font-size: 15px; line-height: 1.5; color: var(--mute); margin-top: 10px; }
+.about-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px var(--gutter); margin-top: 72px; padding-top: 28px; border-top: 1px solid var(--line); }
+.about-cols h3, .path-title { font: 500 12px/1 var(--mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--mute); margin-bottom: 14px; }
+.about-cols p { font-size: 16px; line-height: 1.55; }
+.path-title { margin-top: 72px; margin-bottom: 0; padding-bottom: 14px; }
+.path { list-style: none; border-top: 1px solid var(--line); }
+.path li { display: grid; grid-template-columns: minmax(130px, 1fr) 3fr; gap: var(--gutter); padding: 20px 0; border-bottom: 1px solid var(--line); }
+.p-when { font: 500 12px/1.6 var(--mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--mute); }
+.p-what { font-size: 16px; line-height: 1.5; color: var(--mute); }
+.p-what b { display: block; font-weight: 500; font-size: 18px; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 2px; }
+.path + .facts { border-top: 0; margin-top: 40px; padding-top: 0; }
+.about-cta { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 40px; font-weight: 500; }
+.about-cta a { text-underline-offset: 4px; }
 .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 28px var(--gutter); margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--line); }
 .facts dt { font: 500 12px/1 var(--mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--mute); margin-bottom: 8px; }
 .facts dd { font-size: 16px; }
@@ -319,6 +335,9 @@ a.row:hover .r-go { transform: translate(4px, -4px); }
   .card-vis { padding: 16px; }
   .term-lines li { white-space: normal; }
   .about { grid-template-columns: 1fr; gap: 24px; }
+  .about-side { position: static; }
+  .about-cols { grid-template-columns: 1fr; margin-top: 48px; }
+  .path li { grid-template-columns: 1fr; gap: 6px; }
   .facts { grid-template-columns: 1fr; margin-top: 40px; }
   .btn { height: 46px; padding: 0 20px; }
   .preview { display: none; }
