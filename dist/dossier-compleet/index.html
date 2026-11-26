@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dossier Compleet — case study by Karim Hoceine</title>
+  <meta name="description" content="Dossier Compleet: collects quarterly documents from an office’s clients, checks them with clear, tested rules, sends reminders and lets a person decide unclear cases. Demo data only.">
+  <meta name="theme-color" content="#EEEDE9">
+  <link rel="canonical" href="https://portfolio-navy-nine-2twekudjjz.vercel.app/dossier-compleet/">
+  <!-- Social preview (LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Dossier Compleet — Karim Hoceine">
+  <meta property="og:description" content="Collects documents from an administration office’s clients, checks them with clear rules and sends reminders. Unclear cases go to a person.">
+  <meta property="og:image" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/assets/og/dossier-compleet.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/dossier-compleet/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="case-page">
+  <a class="skip" href="#case">Skip to the case</a>
+
+  <header class="nav" id="nav">
+    <a class="nav-name" href="../" aria-label="Karim Hoceine, home"><span class="roll" data-text="Karim Hoceine">Karim Hoceine</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="../#work"><span class="roll" data-text="Work">Work</span></a>
+      <a href="../#more"><span class="roll" data-text="Projects">Projects</span></a>
+      <a href="../#about"><span class="roll" data-text="About">About</span></a>
+      <a href="../#contact"><span class="roll" data-text="Contact">Contact</span></a>
+    </nav>
+    <div class="nav-meta"><p class="nav-status"><span class="dot" aria-hidden="true"></span><span>Available · AMS <time id="clock">--:--</time></span></p><a class="nav-cv" href="../assets/CV_Karim_Hoceine_EN.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
+  </header>
+
+  <main id="case">
+    <section class="case-hero" aria-labelledby="case-title">
+      <a class="case-back" href="../#more"><span aria-hidden="true">←</span> All work</a>
+      <p class="label">Case <span>· 06</span></p>
+      <h1 class="case-title" id="case-title" data-split="rise">Dossier Compleet</h1>
+      <div class="case-intro">
+        <p class="case-lede" data-reveal>Collects documents from an office’s clients, checks them with clear rules and sends reminders. Unclear cases go to a person.</p>
+        <dl class="case-meta" data-reveal><div><dt>Role</dt><dd>Design and build</dd></div><div><dt>Period</dt><dd>October 2026</dd></div><div><dt>Type</dt><dd>Portfolio project, open on GitHub (MIT)</dd></div><div><dt>Status</dt><dd>Demo with made-up data. Not a live service.</dd></div></dl>
+      </div>
+      <div class="case-actions"><a class="btn btn-ink" href="https://github.com/karimhoceine2-netizen/dossier-compleet"><span>Read the code ↗</span></a></div>
+      <div class="case-panel" data-reveal><div class="cp-head"><span>One quarter, one client</span><span class="cp-live"><span class="dot" aria-hidden="true"></span>1 case needs a person</span></div><ol class="cp-steps"><li class="done"><span>New quarter</span><b>Ask</b></li><li class="done"><span>Upload</span><b>Read</b></li><li class="done"><span>Rules</span><b>Check</b></li><li class="now"><span>Unclear</span><b>A person decides</b></li><li class=""><span>No reply</span><b>Remind</b></li></ol><div class="cp-mail"><p class="cp-from">Needs a person · <b>The name on the receipt doesn’t clearly match</b></p><p class="cp-change"><span class="cp-plus">ok</span> Type, period and readability all check out.</p><p class="cp-change"><span class="cp-plus">unsure</span> The name is a doubtful match, so a person decides.</p><p class="cp-btns"><span class="cp-btn cp-yes">Accept</span><span class="cp-btn">Ask for a new upload</span></p></div></div>
+      <p class="case-cap">Illustration of the flow. The office in the demo is made up, and its screens are in Dutch.</p>
+    </section>
+
+    <section class="case-sec" aria-labelledby="h-1">
+      <div class="case-side"><p class="case-num">01</p><h2 id="h-1">The problem</h2></div>
+      <div class="case-body">
+        <p class="case-big">Every quarter, an administration office chases its clients for receipts and statements.</p><p>Which documents are still missing? Which uploads are wrong? When should someone pick up the phone? In a shared inbox, that is hard to keep track of.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-2">
+      <div class="case-side"><p class="case-num">02</p><h2 id="h-2">How it works</h2></div>
+      <div class="case-body">
+        <ol class="case-steps" style="--n:5"><li data-reveal><span class="s-when">New quarter</span><b>Ask</b><span>Each client gets a request and their own upload link.</span></li><li data-reveal><span class="s-when">Upload</span><b>Read</b><span>The document is read. In the demo this is simulated, not done by a real AI.</span></li><li data-reveal><span class="s-when">Rules</span><b>Check</b><span>Clear rules check the type, name, period and whether it’s readable.</span></li><li data-reveal class="s-owner"><span class="s-when">Unclear</span><b>A person decides</b><span>If something doesn’t clearly match, a person decides, and that decision is saved.</span></li><li data-reveal><span class="s-when">No reply</span><b>Remind</b><span>Clients who don’t respond get reminders, and are flagged for a phone call.</span></li></ol>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-3">
+      <div class="case-side"><p class="case-num">03</p><h2 id="h-3">Design choices</h2></div>
+      <div class="case-body">
+        <ul class="case-rules"><li data-reveal>Reading a document and accepting it are separate steps, so the rules can be tested on their own.</li><li data-reveal>When a name or date doesn’t clearly match, a person decides. The system doesn’t guess.</li><li data-reveal>The simulated reading is clearly labelled, so nobody mistakes it for real AI accuracy.</li><li data-reveal>Everything a client uploads is treated with care, even file names, so the spreadsheet export can’t be misused.</li></ul>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-4">
+      <div class="case-side"><p class="case-num">04</p><h2 id="h-4">Results</h2></div>
+      <div class="case-body">
+        <ul class="case-nums" style="--n:3"><li data-reveal><b>19</b><span>rule scenarios tested</span></li><li data-reveal><b>5</b><span>full workflow tests</span></li><li data-reveal><b>0</b><span>claims about accuracy or time saved</span></li></ul><p class="case-note">A step where a local AI reads real PDFs exists, but wasn’t tested yet. Next: a proper login for the office and a fair accuracy test.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-5">
+      <div class="case-side"><p class="case-num">05</p><h2 id="h-5">Tech and my role</h2></div>
+      <div class="case-body">
+        <p class="case-big">I decided what the workflow should do and built it with an AI coding assistant, then read, ran and tested it.</p><dl class="case-tech"><div data-reveal><dt>Stack</dt><dd>Python standard library, SQLite, HTML, CSS and JavaScript.</dd></div><div data-reveal><dt>Run</dt><dd>One command. The demo needs no packages or keys.</dd></div><div data-reveal><dt>Mail</dt><dd>Emails are saved as local files in a mailbox inside the app. It cannot send email.</dd></div><div data-reveal><dt>Export</dt><dd>Accepted documents as a CSV file.</dd></div></dl><ul class="tags case-tags" aria-label="Skills this shows"><li>Decision rules</li><li>Human-in-the-loop</li><li>Workflow design</li><li>Python</li><li>Testing</li></ul>
+      </div>
+    </section>
+
+    <nav class="case-next" aria-label="More">
+      <a href="../magnifize-assistant/"><span class="label">Next case</span><b>Magnifize assistant <span aria-hidden="true">→</span></b></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <p>© 2026 Karim Hoceine</p>
+      <p>No cookies, no tracking.</p>
+      <p><a href="https://github.com/karimhoceine2-netizen/portfolio">Source ↗</a></p>
+    </div>
+    <p class="footer-name" aria-hidden="true">Karim Hoceine</p>
+  </footer>
+
+  <script src="../case.js" defer></script>
+</body>
+</html>

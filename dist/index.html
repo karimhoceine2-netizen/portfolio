@@ -58,8 +58,8 @@
     <!-- Work -->
     <section class="work" id="work" aria-labelledby="work-title">
       <div class="section-head">
-        <p class="label">Selected work <span>(03)</span></p>
-        <h2 id="work-title" data-split="rise">Three systems, <em>built to hold up.</em></h2>
+        <p class="label">Selected work <span>(04)</span></p>
+        <h2 id="work-title" data-split="rise">Four systems, <em>built to hold up.</em></h2>
       </div>
 
       <div class="stack">
@@ -69,10 +69,10 @@
             <div class="card-text">
               <p class="card-index">01 <span>AI agent runtime · 2026</span></p>
               <h3 id="t-rewind">Rewind</h3>
-              <p class="lede">Kill the worker halfway through a refund. The customer still gets paid exactly once.</p>
-              <p class="body">Every step of the agent is written to a Postgres event log before the next one starts, so another worker can pick up where the first one fell over. A debugger replays and forks any run without touching the real world.</p>
+              <p class="lede">If an AI agent crashes halfway through a refund, the customer still gets paid exactly once.</p>
+              <p class="body">Rewind writes down every step an AI agent takes. After a crash, another computer picks up where the first one stopped, instead of starting over. You can also rewind any run and try it with different instructions, without anything real happening.</p>
               <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>Fastify</li><li>React</li></ul>
-              <a class="card-link" href="https://github.com/karimhoceine2-netizen/rewind" data-cursor="Read the code">Read the code <span aria-hidden="true">↗</span></a>
+              <a class="card-link" href="rewind/" data-cursor="Read the case">Read the case <span aria-hidden="true">→</span></a>
             </div>
             <div class="card-vis">
               <div class="term" aria-label="Terminal: a worker is killed during a refund and another worker finishes it once">
@@ -108,9 +108,9 @@
               <p class="card-index">02 <span>Retrieval &amp; evaluation · 2026</span></p>
               <h3 id="t-rag">Dutch government RAG</h3>
               <p class="lede">Answers Dutch questions from Rijksoverheid.nl, cites its sources, and says so when it doesn’t know.</p>
-              <p class="body">I compared four ways of finding text on a versioned set of 112 questions, checked the answers with an LLM judge, and then checked the judge by hand. It runs in Docker on Google Cloud Run with spending limits, and CI guards the scores on every push.</p>
+              <p class="body">I tested four ways of finding the right page on 112 questions. A second AI graded the answers, and I checked that grader by hand. It runs online with spending limits, and every code change is tested automatically.</p>
               <ul class="tags"><li>Python</li><li>FastAPI</li><li>sentence-transformers</li><li>scikit-learn</li><li>Cloud Run</li></ul>
-              <a class="card-link" href="https://github.com/karimhoceine2-netizen/rag-nl-overheid" data-cursor="Read the code">Read the code <span aria-hidden="true">↗</span></a>
+              <a class="card-link" href="dutch-government-rag/" data-cursor="Read the case">Read the case <span aria-hidden="true">→</span></a>
             </div>
             <div class="card-vis">
               <div class="metrics">
@@ -134,9 +134,10 @@
             <div class="card-text">
               <p class="card-index">03 <span>B2B automation · private system</span></p>
               <h3 id="t-mlg">Multiple Leadflow Generator</h3>
-              <p class="lede">One outreach workflow for four audiences, with source checks and human review before a Gmail draft is created.</p>
-              <p class="body">The dashboard brings the research and the proposed message into one place. The operator checks the evidence and the copy before anything is drafted. Nothing is sent automatically.</p>
+              <p class="lede">Finds companies that could use my studio’s help and writes a first email for each. A person checks every email before it goes anywhere.</p>
+              <p class="body">The research and the proposed email sit together in one dashboard, with a source for every fact. Nothing is sent automatically.</p>
               <ul class="tags"><li>Research</li><li>Source checks</li><li>Human review</li><li>Gmail</li></ul>
+              <a class="card-link" href="multiple-leadflow/" data-cursor="Read the case">Read the case <span aria-hidden="true">→</span></a>
               <p class="card-private"><span class="lock" aria-hidden="true"></span>Private system I built and use for my own studio, Magnifize. No public code.</p>
             </div>
             <div class="card-vis">
@@ -150,6 +151,30 @@
             </div>
           </div>
         </article>
+
+        <!-- Agentic SEO workflow -->
+        <article class="card" style="--i:3" aria-labelledby="t-seo">
+          <div class="card-inner">
+            <div class="card-text">
+              <p class="card-index">04 <span>AI agent · November 2026</span></p>
+              <h3 id="t-seo">Agentic SEO workflow</h3>
+              <p class="lede">An AI agent that makes a local business website a little easier to find every week, and never publishes anything without the owner’s click.</p>
+              <p class="body">Every week it measures how often a business is mentioned, picks one improvement and builds a preview. The owner gets an email and decides: publish or reject.</p>
+              <ul class="tags"><li>AI agent</li><li>Claude API</li><li>Cloudflare</li><li>Human-in-the-loop</li></ul>
+              <a class="card-link" href="agentic-seo-workflow/" data-cursor="Read the case">Read the case <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="card-vis">
+              <ol class="flow" style="--p:.75" aria-label="One week of the agent">
+                <li class="done"><b>Measure</b><span>Count how often AI assistants mention the business.</span></li>
+                <li class="done"><b>Choose</b><span>Pick one improvement from checked facts only.</span></li>
+                <li class="done"><b>Check</b><span>A critic AI and fixed rules check every fact.</span></li>
+                <li class="now"><b>Owner decides</b><span>One click: publish or reject.</span></li>
+                <li><b>Verify</b><span>Check the live site, roll back on errors.</span></li>
+              </ol>
+              <p class="shot-note">Own project · tested on a test copy of magnifize.nl, not running for clients</p>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -160,13 +185,13 @@
         <h2 id="more-title" data-split="rise">Also built: <em>demos and client work.</em></h2>
       </div>
       <ul class="rows">
-        <li><a class="row" href="https://github.com/karimhoceine2-netizen/leadflow" data-preview="assets/leadflow-dashboard.jpg"><span class="r-name">LeadFlow</span><span class="r-desc">Lead intake with a durable outbox, retries and idempotent processing. Demo data.</span><span class="r-kind">Code</span><span class="r-go" aria-hidden="true">↗</span></a></li>
-        <li><a class="row" href="https://github.com/karimhoceine2-netizen/dossier-compleet" data-preview="assets/dossier-dashboard.jpg"><span class="r-name">Dossier Compleet</span><span class="r-desc">Document collection with decision rules, human review and reminders. Demo data.</span><span class="r-kind">Code</span><span class="r-go" aria-hidden="true">↗</span></a></li>
-        <li><a class="row" href="https://magnifize.nl"><span class="r-name">Magnifize assistant</span><span class="r-desc">Answers visitor questions on magnifize.nl and hands over to a person when it should.</span><span class="r-kind">Live chatbot</span><span class="r-go" aria-hidden="true">↗</span></a></li>
-        <li><div class="row"><span class="r-name">LeadFlow for Mizaan</span><span class="r-desc">Finds schools and organisations and drafts sourced emails, with a Gmail side panel that sums up replies.</span><span class="r-kind">Client app</span><span class="r-go r-private">Private</span></div></li>
-        <li><a class="row" href="https://mizaanjeugdgezin.nl"><span class="r-name">Mizaan Jeugd &amp; Gezin</span><span class="r-desc">Twelve pages for a youth-care organisation, with SEO and a feedback form.</span><span class="r-kind">Website</span><span class="r-go" aria-hidden="true">↗</span></a></li>
-        <li><a class="row" href="https://sabaexposure.nl/"><span class="r-name">SABA Exposure</span><span class="r-desc">A bilingual site, Dutch and English, for a short-form video agency.</span><span class="r-kind">Website</span><span class="r-go" aria-hidden="true">↗</span></a></li>
-        <li><a class="row" href="https://ivso-instituut.nl/"><span class="r-name">IVSO Instituut</span><span class="r-desc">Trainings, programmes and an expert network for a training institute.</span><span class="r-kind">Website</span><span class="r-go" aria-hidden="true">↗</span></a></li>
+        <li><a class="row" href="leadflow/" data-preview="assets/leadflow-dashboard.jpg"><span class="r-name">LeadFlow</span><span class="r-desc">A contact form and simple CRM where no request gets lost or handled twice, even when something breaks. Demo data.</span><span class="r-kind">Case · code</span><span class="r-go" aria-hidden="true">→</span></a></li>
+        <li><a class="row" href="dossier-compleet/" data-preview="assets/dossier-dashboard.jpg"><span class="r-name">Dossier Compleet</span><span class="r-desc">Collects documents from an office’s clients, checks them with clear rules and sends reminders. Unclear cases go to a person. Demo data.</span><span class="r-kind">Case · code</span><span class="r-go" aria-hidden="true">→</span></a></li>
+        <li><a class="row" href="magnifize-assistant/" data-preview="assets/previews/magnifize-assistant.jpg"><span class="r-name">Magnifize assistant</span><span class="r-desc">Answers visitor questions on magnifize.nl and hands over to a person when it should.</span><span class="r-kind">Live chatbot</span><span class="r-go" aria-hidden="true">→</span></a></li>
+        <li><a class="row" href="leadflow-for-mizaan/" data-preview="assets/previews/mizaan-app-overzicht.jpg"><span class="r-name">LeadFlow for Mizaan</span><span class="r-desc">Helps a youth-care organisation find schools and partners and write personal emails in Gmail. Nothing is sent without the owner.</span><span class="r-kind">Client app</span><span class="r-go" aria-hidden="true">→</span></a></li>
+        <li><a class="row" href="https://mizaanjeugdgezin.nl" data-preview="assets/previews/mizaan-site.jpg"><span class="r-name">Mizaan Jeugd &amp; Gezin</span><span class="r-desc">Twelve pages for a youth-care organisation, with SEO and a feedback form.</span><span class="r-kind">Website</span><span class="r-go" aria-hidden="true">↗</span></a></li>
+        <li><a class="row" href="https://sabaexposure.nl/" data-preview="assets/previews/saba-site.jpg"><span class="r-name">SABA Exposure</span><span class="r-desc">A bilingual site, Dutch and English, for a short-form video agency.</span><span class="r-kind">Website</span><span class="r-go" aria-hidden="true">↗</span></a></li>
+        <li><a class="row" href="https://ivso-instituut.nl/" data-preview="assets/previews/ivso-site.jpg"><span class="r-name">IVSO Instituut</span><span class="r-desc">Trainings, programmes and an expert network for a training institute.</span><span class="r-kind">Website</span><span class="r-go" aria-hidden="true">↗</span></a></li>
       </ul>
       <div class="preview" id="preview" aria-hidden="true"><img alt="" src="assets/leadflow-dashboard.jpg" width="340" height="213"></div>
     </section>

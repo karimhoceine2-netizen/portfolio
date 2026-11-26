@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rewind — case study by Karim Hoceine</title>
+  <meta name="description" content="Rewind keeps AI agents from doing things twice after a crash, and lets you replay any run with different instructions. Test: 1,000 refunds, 240 crashes, 0 double refunds.">
+  <meta name="theme-color" content="#EEEDE9">
+  <link rel="canonical" href="https://portfolio-navy-nine-2twekudjjz.vercel.app/rewind/">
+  <!-- Social preview (LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Rewind — Karim Hoceine">
+  <meta property="og:description" content="Rewind keeps AI agents from doing things twice after a crash. In a test with 240 crashes: 0 double refunds, against 41 for a normal agent.">
+  <meta property="og:image" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/assets/og/rewind.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/rewind/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="case-page">
+  <a class="skip" href="#case">Skip to the case</a>
+
+  <header class="nav" id="nav">
+    <a class="nav-name" href="../" aria-label="Karim Hoceine, home"><span class="roll" data-text="Karim Hoceine">Karim Hoceine</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="../#work"><span class="roll" data-text="Work">Work</span></a>
+      <a href="../#more"><span class="roll" data-text="Projects">Projects</span></a>
+      <a href="../#about"><span class="roll" data-text="About">About</span></a>
+      <a href="../#contact"><span class="roll" data-text="Contact">Contact</span></a>
+    </nav>
+    <div class="nav-meta"><p class="nav-status"><span class="dot" aria-hidden="true"></span><span>Available · AMS <time id="clock">--:--</time></span></p><a class="nav-cv" href="../assets/CV_Karim_Hoceine_EN.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
+  </header>
+
+  <main id="case">
+    <section class="case-hero" aria-labelledby="case-title">
+      <a class="case-back" href="../#work"><span aria-hidden="true">←</span> All work</a>
+      <p class="label">Case <span>· 01</span></p>
+      <h1 class="case-title" id="case-title" data-split="rise">Rewind</h1>
+      <div class="case-intro">
+        <p class="case-lede" data-reveal>If an AI agent crashes halfway through a refund, the customer still gets paid exactly once.</p>
+        <dl class="case-meta" data-reveal><div><dt>Role</dt><dd>Design and build</dd></div><div><dt>Period</dt><dd>November 2026</dd></div><div><dt>Type</dt><dd>Portfolio project, open on GitHub</dd></div><div><dt>Status</dt><dd>Public code, tested automatically. A portfolio project, not a product.</dd></div></dl>
+      </div>
+      <div class="case-actions"><a class="btn btn-ink" href="https://github.com/karimhoceine2-netizen/rewind"><span>Read the code ↗</span></a><a class="btn" href="https://github.com/karimhoceine2-netizen/rewind/blob/main/docs/demo/rewind-demo.mp4"><span>Watch the 100-second demo ↗</span></a></div>
+      <div class="case-panel" data-reveal>
+        <div class="cp-head"><span>The real test · I switch the computer off right after the refund</span><span class="cp-live"><span class="dot" aria-hidden="true"></span>paid once</span></div>
+        <div class="term"><p class="term-bar"><i></i><i></i><i></i><span>rewind — demo:crash</span></p>
+          <ol class="term-lines">
+            <li class="on"><span class="t-dim">$</span> npm run demo:crash</li>
+            <li class="on">refund order A-100</li>
+            <li class="on"><span class="t-hot">kill -9 worker-1</span> <span class="t-dim">after the refund, before it was recorded</span></li>
+            <li class="on">worker-2 takes over the run</li>
+            <li class="on">refunds: 1 &nbsp; emails: 1 &nbsp;<span class="t-volt">✓ exactly once</span></li>
+          </ol></div>
+        <div class="versus"><p class="versus-cap">1,000 refunds · 240 crashes on purpose</p>
+          <table><thead><tr><th scope="col"><span class="sr">Measure</span></th><th scope="col">Rewind</th><th scope="col">Normal agent</th></tr></thead>
+          <tbody><tr><th scope="row">Customers refunded twice</th><td class="good">0</td><td>41</td></tr>
+          <tr><th scope="row">Customers emailed twice</th><td class="good">0</td><td>110</td></tr>
+          <tr><th scope="row">Rules broken</th><td class="good">0</td><td>151</td></tr></tbody></table></div>
+      </div>
+      
+    </section>
+
+    <section class="case-sec" aria-labelledby="h-1">
+      <div class="case-side"><p class="case-num">01</p><h2 id="h-1">The problem</h2></div>
+      <div class="case-body">
+        <p class="case-big">AI agents now do real work: they answer customers, send emails and refund money.</p><p>But computers crash. Most agents then simply start over, and do things twice. A customer gets refunded two times, or gets the same email twice.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-2">
+      <div class="case-side"><p class="case-num">02</p><h2 id="h-2">How it works</h2></div>
+      <div class="case-body">
+        <ol class="case-steps" style="--n:4"><li data-reveal><span class="s-when">Every step</span><b>Write it down</b><span>Before the agent does the next thing, Rewind writes the last step down.</span></li><li data-reveal><span class="s-when">Before money moves</span><b>Note the plan</b><span>Before an action that can’t be undone, like a refund, Rewind first notes that it’s about to happen.</span></li><li data-reveal><span class="s-when">After a crash</span><b>Pick up</b><span>Another computer reads the notes and continues where the first one stopped, instead of starting over.</span></li><li data-reveal><span class="s-when">Not sure?</span><b>Ask a person</b><span>If Rewind can’t check whether the money already went out, it stops and asks a person. It never guesses.</span></li></ol><figure class="case-shot" data-reveal><img src="../assets/rewind/rewind-debugger.jpg" width="1600" height="876" loading="lazy" decoding="async" alt="Rewind debugger after a crash: worker lost, run taken over by another worker, refund recovered"><figcaption>After the crash: the first computer died right after the refund, and a second one finished the job without paying again.</figcaption></figure>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-3">
+      <div class="case-side"><p class="case-num">03</p><h2 id="h-3">Promises Rewind keeps</h2></div>
+      <div class="case-body">
+        <ul class="case-rules"><li data-reveal>Nothing is done twice after a crash. Finished steps are read from the notes, not redone.</li><li data-reveal>A computer that crashed and comes back can’t interfere. It has lost its turn and can no longer write.</li><li data-reveal>Actions are sorted by risk: safe to repeat, safe to retry, or never repeat without checking first.</li><li data-reveal>When it can’t be sure, it says so and asks a person. Nobody can guarantee “exactly once” over the internet, and Rewind doesn’t pretend it can.</li></ul>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-4">
+      <div class="case-side"><p class="case-num">04</p><h2 id="h-4">A time machine for agents</h2></div>
+      <div class="case-body">
+        <p class="case-big">You can rewind any past run and try it again with different instructions.</p><p>In such a test run, emails and payments are only simulated, so nothing real happens. You can also replay all past runs with new instructions, and see which decisions would change before you change anything for real.</p><figure class="case-shot" data-reveal><img src="../assets/rewind/rewind-fork.jpg" width="1600" height="850" loading="lazy" decoding="async" alt="Rewind side-by-side view: the original run refunds the order, the test run with new instructions offers a voucher"><figcaption>Left: the original run refunds the order. Right: the same run with new instructions offers a voucher instead. Its email is only simulated.</figcaption></figure>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-5">
+      <div class="case-side"><p class="case-num">05</p><h2 id="h-5">Results</h2></div>
+      <div class="case-body">
+        <ul class="case-nums" style="--n:4"><li data-reveal><b>0 vs 41</b><span>customers refunded twice: Rewind vs a normal agent (€635.71 paid too much)</span></li><li data-reveal><b>0 vs 110</b><span>customers emailed twice</span></li><li data-reveal><b>½ second</b><span>to recover after a crash, typically</span></li><li data-reveal><b>49</b><span>automated tests</span></li></ul><p class="case-note">The test: 1,000 refunds, with a random computer switched off hard every tenth of a second, 240 times in total. Measured on a laptop with a stand-in for the AI model. The full method is in the code.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-6">
+      <div class="case-side"><p class="case-num">06</p><h2 id="h-6">Tech and my role</h2></div>
+      <div class="case-body">
+        <p class="case-big">I designed Rewind and built it with AI coding tools. I decided what we made, then read, ran and tested every part.</p><dl class="case-tech"><div data-reveal><dt>Runtime</dt><dd>TypeScript on Node.js. Event log, job queue, leases and live updates in one Postgres database (SKIP LOCKED, fencing tokens, LISTEN/NOTIFY).</dd></div><div data-reveal><dt>Debugger</dt><dd>Fastify API with Server-Sent Events, and a React + Vite interface.</dd></div><div data-reveal><dt>Tests</dt><dd>Vitest and fast-check (property-based tests). A chaos test with kill -9 runs in CI.</dd></div><div data-reveal><dt>Scope</dt><dd>One database, a mock model in tests, no login or multiple customers. A portfolio project, not a product.</dd></div></dl><ul class="tags case-tags" aria-label="Skills this shows"><li>Crash recovery</li><li>Distributed systems</li><li>PostgreSQL</li><li>AI agents</li><li>Testing under failure</li></ul>
+      </div>
+    </section>
+
+    <nav class="case-next" aria-label="More">
+      <a href="../dutch-government-rag/"><span class="label">Next case</span><b>Dutch government RAG <span aria-hidden="true">→</span></b></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <p>© 2026 Karim Hoceine</p>
+      <p>No cookies, no tracking.</p>
+      <p><a href="https://github.com/karimhoceine2-netizen/portfolio">Source ↗</a></p>
+    </div>
+    <p class="footer-name" aria-hidden="true">Karim Hoceine</p>
+  </footer>
+
+  <script src="../case.js" defer></script>
+</body>
+</html>

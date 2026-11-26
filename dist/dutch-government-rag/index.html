@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dutch government RAG — case study by Karim Hoceine</title>
+  <meta name="description" content="A question-answering system for Rijksoverheid.nl that shows its sources and says when it doesn’t know. Four search methods tested on 112 questions; an AI grader checked by hand.">
+  <meta name="theme-color" content="#EEEDE9">
+  <link rel="canonical" href="https://portfolio-navy-nine-2twekudjjz.vercel.app/dutch-government-rag/">
+  <!-- Social preview (LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Dutch government RAG — Karim Hoceine">
+  <meta property="og:description" content="Answers Dutch questions from Rijksoverheid.nl, shows its sources, and says “I don’t know” when the pages don’t cover it. Tested on 112 questions.">
+  <meta property="og:image" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/assets/og/dutch-government-rag.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/dutch-government-rag/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="case-page">
+  <a class="skip" href="#case">Skip to the case</a>
+
+  <header class="nav" id="nav">
+    <a class="nav-name" href="../" aria-label="Karim Hoceine, home"><span class="roll" data-text="Karim Hoceine">Karim Hoceine</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="../#work"><span class="roll" data-text="Work">Work</span></a>
+      <a href="../#more"><span class="roll" data-text="Projects">Projects</span></a>
+      <a href="../#about"><span class="roll" data-text="About">About</span></a>
+      <a href="../#contact"><span class="roll" data-text="Contact">Contact</span></a>
+    </nav>
+    <div class="nav-meta"><p class="nav-status"><span class="dot" aria-hidden="true"></span><span>Available · AMS <time id="clock">--:--</time></span></p><a class="nav-cv" href="../assets/CV_Karim_Hoceine_EN.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
+  </header>
+
+  <main id="case">
+    <section class="case-hero" aria-labelledby="case-title">
+      <a class="case-back" href="../#work"><span aria-hidden="true">←</span> All work</a>
+      <p class="label">Case <span>· 02</span></p>
+      <h1 class="case-title" id="case-title" data-split="rise">Dutch government RAG</h1>
+      <div class="case-intro">
+        <p class="case-lede" data-reveal>Answers Dutch questions from Rijksoverheid.nl, shows where each answer comes from, and says so when it doesn’t know.</p>
+        <dl class="case-meta" data-reveal><div><dt>Role</dt><dd>Design, build and testing</dd></div><div><dt>Period</dt><dd>November 2026</dd></div><div><dt>Type</dt><dd>Portfolio project, open on GitHub</dd></div><div><dt>Status</dt><dd>Runs online on Google Cloud, with daily limits.</dd></div></dl>
+      </div>
+      <div class="case-actions"><a class="btn btn-ink" href="https://github.com/karimhoceine2-netizen/rag-nl-overheid"><span>Read the code ↗</span></a><a class="btn" href="https://rag-nl-overheid-440512847068.europe-west4.run.app/docs"><span>Try it online ↗</span></a></div>
+      <div class="case-panel" data-reveal>
+        <div class="cp-head"><span>Test results · 112 questions</span><span class="cp-live"><span class="dot" aria-hidden="true"></span>checked by hand</span></div>
+        <div class="metrics" style="grid-column:1/-1"><ul>
+          <li><span>Found the right page (in the top 5)</span><b>73/74</b></li>
+          <li><span>Answers backed by their source</span><b>72/74</b></li>
+          <li><span>Correct source link</span><b>71/72</b></li>
+          <li><span>Said “I don’t know” when it should</span><b>35/38</b></li>
+        </ul><p class="metrics-note">I checked the AI grader myself: <b>10 of 11</b> of its verdicts held up.</p></div>
+      </div>
+      
+    </section>
+
+    <section class="case-sec" aria-labelledby="h-1">
+      <div class="case-side"><p class="case-num">01</p><h2 id="h-1">The problem</h2></div>
+      <div class="case-body">
+        <p class="case-big">Government websites have the answers, but they are long and spread over many pages.</p><p>This system answers questions in Dutch using Rijksoverheid.nl. It shows where each part of the answer comes from, and says “I don’t know” when the pages don’t cover the question.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-2">
+      <div class="case-side"><p class="case-num">02</p><h2 id="h-2">How it works</h2></div>
+      <div class="case-body">
+        <ol class="case-steps" style="--n:4"><li data-reveal><span class="s-when">Library</span><b>Collect</b><span>130 documents from Rijksoverheid.nl, cut into 210 short pieces.</span></li><li data-reveal><span class="s-when">Search</span><b>Find</b><span>For each question, it finds the pieces of text that fit best.</span></li><li data-reveal><span class="s-when">Answer</span><b>Write</b><span>An AI writes the answer and links each claim to its source.</span></li><li data-reveal><span class="s-when">Not covered?</span><b>Say so</b><span>If the pieces don’t answer the question, it says it doesn’t know.</span></li></ol>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-3">
+      <div class="case-side"><p class="case-num">03</p><h2 id="h-3">Four ways to search</h2></div>
+      <div class="case-body">
+        <p class="case-big">I tested four ways of finding the right text, on the same 112 questions.</p><ul class="case-rules"><li data-reveal>The best all-round method found the right page in the top 5 for 73 of 74 questions, in about a hundredth of a second.</li><li data-reveal>A slower method was a little better at putting the right page first, but took more than a second per question.</li><li data-reveal>I kept the fast one: nearly as good, and about a hundred times quicker.</li><li data-reveal>Every result is saved with the exact version of the questions, so scores can be compared fairly.</li></ul>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-4">
+      <div class="case-side"><p class="case-num">04</p><h2 id="h-4">Checking the grader</h2></div>
+      <div class="case-body">
+        <p class="case-big">A second AI graded the answers. But an AI grader can be wrong too, so I checked it by hand.</p><ol class="case-time"><li data-reveal><b>The AI grader checked every answer</b><span>For 72 of 74 answers, everything the answer said was in the source it linked to.</span></li><li data-reveal><b>I checked 11 of its verdicts myself</b><span>10 of 11 were right. The one mistake: the grader was too strict.</span></li><li data-reveal><b>A second check, without AI</b><span>A simple check in code found an answer the grader approved, but that didn’t actually answer the question.</span></li><li data-reveal class="t-no"><b>An extra feature I left out</b><span>A model to predict “can I answer this?” was only slightly better than a simple rule (F1 0.76 against 0.73). Not worth it, so I left it out.</span></li></ol><ul class="case-nums" style="--n:4"><li data-reveal><b>73/74</b><span>right page found in the top 5</span></li><li data-reveal><b>72/74</b><span>answers backed by their source</span></li><li data-reveal><b>35/38</b><span>said “I don’t know” when it should</span></li><li data-reveal><b>10/11</b><span>grader verdicts that held up</span></li></ul><p class="case-note">Honest limit: part of the questions were written while knowing the texts, so they are probably easier than real questions.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-5">
+      <div class="case-side"><p class="case-num">05</p><h2 id="h-5">Running online</h2></div>
+      <div class="case-body">
+        <ul class="case-rules"><li data-reveal>It runs in a container on Google Cloud, which switches off when nobody uses it.</li><li data-reveal>Costs are capped: searching is free, and there are at most 50 AI answers per day.</li><li data-reveal>Everything it needs is built in, so starting up downloads nothing.</li><li data-reveal>Every code change re-runs the tests and checks that the scores don’t drop.</li></ul>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-6">
+      <div class="case-side"><p class="case-num">06</p><h2 id="h-6">Tech and my role</h2></div>
+      <div class="case-body">
+        <p class="case-big">I built the pipeline, designed the tests and checked the grader myself, using AI coding tools along the way.</p><dl class="case-tech"><div data-reveal><dt>Language and API</dt><dd>Python, FastAPI, uv.</dd></div><div data-reveal><dt>Search</dt><dd>BM25, sentence-transformers embeddings, a hybrid with reciprocal rank fusion, and a reranker.</dd></div><div data-reveal><dt>Models</dt><dd>Claude Haiku writes the answers, Claude Sonnet grades them.</dd></div><div data-reveal><dt>Running</dt><dd>Docker, Google Cloud Run, GitHub Actions with minimum scores.</dd></div></dl><ul class="tags case-tags" aria-label="Skills this shows"><li>RAG</li><li>Search evaluation</li><li>LLM-as-judge</li><li>Docker</li><li>Cloud Run</li><li>CI</li></ul>
+      </div>
+    </section>
+
+    <nav class="case-next" aria-label="More">
+      <a href="../multiple-leadflow/"><span class="label">Next case</span><b>Multiple Leadflow Generator <span aria-hidden="true">→</span></b></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <p>© 2026 Karim Hoceine</p>
+      <p>No cookies, no tracking.</p>
+      <p><a href="https://github.com/karimhoceine2-netizen/portfolio">Source ↗</a></p>
+    </div>
+    <p class="footer-name" aria-hidden="true">Karim Hoceine</p>
+  </footer>
+
+  <script src="../case.js" defer></script>
+</body>
+</html>

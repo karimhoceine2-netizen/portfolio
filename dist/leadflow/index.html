@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeadFlow — case study by Karim Hoceine</title>
+  <meta name="description" content="LeadFlow: a contact form and simple CRM where no request gets lost or handled twice, even when the next step fails. 97 automated tests, demo data only.">
+  <meta name="theme-color" content="#EEEDE9">
+  <link rel="canonical" href="https://portfolio-navy-nine-2twekudjjz.vercel.app/leadflow/">
+  <!-- Social preview (LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="LeadFlow — Karim Hoceine">
+  <meta property="og:description" content="A contact form and simple CRM where no request gets lost or handled twice, even when something breaks along the way.">
+  <meta property="og:image" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/assets/og/leadflow.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/leadflow/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="case-page">
+  <a class="skip" href="#case">Skip to the case</a>
+
+  <header class="nav" id="nav">
+    <a class="nav-name" href="../" aria-label="Karim Hoceine, home"><span class="roll" data-text="Karim Hoceine">Karim Hoceine</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="../#work"><span class="roll" data-text="Work">Work</span></a>
+      <a href="../#more"><span class="roll" data-text="Projects">Projects</span></a>
+      <a href="../#about"><span class="roll" data-text="About">About</span></a>
+      <a href="../#contact"><span class="roll" data-text="Contact">Contact</span></a>
+    </nav>
+    <div class="nav-meta"><p class="nav-status"><span class="dot" aria-hidden="true"></span><span>Available · AMS <time id="clock">--:--</time></span></p><a class="nav-cv" href="../assets/CV_Karim_Hoceine_EN.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
+  </header>
+
+  <main id="case">
+    <section class="case-hero" aria-labelledby="case-title">
+      <a class="case-back" href="../#more"><span aria-hidden="true">←</span> All work</a>
+      <p class="label">Case <span>· 05</span></p>
+      <h1 class="case-title" id="case-title" data-split="rise">LeadFlow</h1>
+      <div class="case-intro">
+        <p class="case-lede" data-reveal>A contact form and simple CRM where no request gets lost or handled twice, even when something breaks.</p>
+        <dl class="case-meta" data-reveal><div><dt>Role</dt><dd>Design and build</dd></div><div><dt>Period</dt><dd>October 2026</dd></div><div><dt>Type</dt><dd>Portfolio project, open on GitHub (MIT)</dd></div><div><dt>Status</dt><dd>Demo with made-up data. Not used by clients.</dd></div></dl>
+      </div>
+      <div class="case-actions"><a class="btn btn-ink" href="https://github.com/karimhoceine2-netizen/leadflow"><span>Read the code ↗</span></a></div>
+      <div class="case-panel" data-reveal><div class="cp-head"><span>One request, from form to follow-up</span><span class="cp-live"><span class="dot" aria-hidden="true"></span>Handled once</span></div><ol class="cp-steps"><li class="done"><span>Form</span><b>Request in</b></li><li class="done"><span>Together</span><b>Save</b></li><li class="done"><span>Sender</span><b>Pass on</b></li><li class="now"><span>Receiver</span><b>Handle once</b></li><li class=""><span>CRM</span><b>Follow up</b></li></ol><div class="cp-mail"><p class="cp-from">Delivery log · <b>Passed on after one retry</b></p><p class="cp-change"><span class="cp-plus">try 1</span> the receiver didn’t answer, so it tries again in 2 seconds</p><p class="cp-change"><span class="cp-plus">try 2</span> handled, and a receipt is saved</p></div></div>
+      <p class="case-cap">Illustration of the flow. The app itself only holds made-up records.</p>
+    </section>
+
+    <section class="case-sec" aria-labelledby="h-1">
+      <div class="case-side"><p class="case-num">01</p><h2 id="h-1">The problem</h2></div>
+      <div class="case-body">
+        <p class="case-big">When someone fills in a contact form, that’s only the start.</p><p>The request has to be saved safely, someone has to follow it up, and any automatic next step has to happen exactly once. Not zero times, not twice, even if something fails along the way.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-2">
+      <div class="case-side"><p class="case-num">02</p><h2 id="h-2">How it works</h2></div>
+      <div class="case-body">
+        <ol class="case-steps" style="--n:5"><li data-reveal><span class="s-when">Form</span><b>Check</b><span>The form is checked and the request is saved.</span></li><li data-reveal><span class="s-when">Clicked twice?</span><b>Ignore copies</b><span>If the same request arrives twice, it is only saved once.</span></li><li data-reveal><span class="s-when">Together</span><b>Save</b><span>The request and its follow-up task are saved in one go, so one can’t exist without the other.</span></li><li data-reveal><span class="s-when">Sender</span><b>Pass on</b><span>A background worker passes the task on, and tries again later if that fails.</span></li><li data-reveal><span class="s-when">Receiver</span><b>Keep a receipt</b><span>The receiver keeps a receipt, so a repeated delivery isn’t handled twice.</span></li></ol>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-3">
+      <div class="case-side"><p class="case-num">03</p><h2 id="h-3">Promises the app keeps</h2></div>
+      <div class="case-body">
+        <ul class="case-rules"><li data-reveal>A saved request never loses its follow-up.</li><li data-reveal>“Delivered” means the receiver confirmed it, not just that the connection worked.</li><li data-reveal>If a worker stalls and another one takes over, the first one can no longer mark the task as done.</li><li data-reveal>The automatic status is kept apart from the status a person chooses in the CRM.</li><li data-reveal>The demo uses fixed rules, not AI, and it doesn’t send email.</li></ul>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-4">
+      <div class="case-side"><p class="case-num">04</p><h2 id="h-4">Results</h2></div>
+      <div class="case-body">
+        <ul class="case-nums" style="--n:3"><li data-reveal><b>97</b><span>automated tests on the server (1 skipped)</span></li><li data-reveal><b>1</b><span>receipt, even when the same request is sent twice</span></li><li data-reveal><b>0</b><span>real people’s data: every record is made up</span></li></ul><p class="case-note">A ready-made workflow for the automation tool n8n is included, but was not run.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-5">
+      <div class="case-side"><p class="case-num">05</p><h2 id="h-5">Tech and my role</h2></div>
+      <div class="case-body">
+        <p class="case-big">I designed what the app had to guarantee and built it with an AI coding assistant. I can explain every design choice.</p><dl class="case-tech"><div data-reveal><dt>Server</dt><dd>Python, FastAPI, Pydantic, SQLite, httpx.</dd></div><div data-reveal><dt>Interface</dt><dd>Next.js, React, TypeScript and Tailwind CSS.</dd></div><div data-reveal><dt>Workflow</dt><dd>Transactional outbox, idempotency keys, leases, retries with backoff, signed delivery (HMAC) and receipts.</dd></div><div data-reveal><dt>CRM</dt><dd>Local admin login, search and filters, and a history of every status change.</dd></div></dl><ul class="tags case-tags" aria-label="Skills this shows"><li>Reliable workflows</li><li>Idempotency</li><li>FastAPI</li><li>Next.js</li><li>Automation</li></ul>
+      </div>
+    </section>
+
+    <nav class="case-next" aria-label="More">
+      <a href="../dossier-compleet/"><span class="label">Next case</span><b>Dossier Compleet <span aria-hidden="true">→</span></b></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <p>© 2026 Karim Hoceine</p>
+      <p>No cookies, no tracking.</p>
+      <p><a href="https://github.com/karimhoceine2-netizen/portfolio">Source ↗</a></p>
+    </div>
+    <p class="footer-name" aria-hidden="true">Karim Hoceine</p>
+  </footer>
+
+  <script src="../case.js" defer></script>
+</body>
+</html>
