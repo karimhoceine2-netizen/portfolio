@@ -1,0 +1,7 @@
+/* Theme for the case pages: colours and typeface shared with the home page. */
+@font-face { font-family: "Archivo"; src: url(assets/fonts/archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+:root { --paper: #e9ebef; --paper-2: #dde0e6; --ink: #0b0c11; --ink-2: #14161d; --ink-3: #1e212b; --mute: #555b68; --bone: #eceef3; --ash: #9aa0ae; --volt: #8da4ff; --line: rgba(11,12,17,.13); --line-dark: rgba(236,238,243,.12); --sans: "Archivo", system-ui, sans-serif; }
+.nav::before { background: rgba(233,235,239,.78); }
+.case-title { font-weight: 700; font-stretch: 112%; letter-spacing: -.045em; }
+.footer-name { font-weight: 700; font-stretch: 112%; }
+.nav-cv:hover { background: #2340ff; }

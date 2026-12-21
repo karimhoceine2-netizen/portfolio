@@ -1,11 +1,10 @@
 # Karim Hoceine — portfolio
 
-My portfolio site: three projects with the numbers behind them. Rewind (a crash-safe runtime for AI agents), a Dutch RAG system with a full evaluation and an outreach workflow with human review, plus LeadFlow, Dossier Compleet, client work and a live chatbot.
-
-Three project panels stack while you scroll; each one shows its numbers with the source file underneath.
+My portfolio site. The hero is a playable crash test: eight computers pay out 1,000 refunds, you switch one off, and you see whether anyone gets paid twice. After that come four systems with the numbers behind them, client work and my own products.
 
 Every number on the page comes from a linked repository:
 - 73/74, 10/11 and 0.76 vs 0.73: [rag-nl-overheid](https://github.com/karimhoceine2-netizen/rag-nl-overheid) `evals/results/` (question set v2)
+- 35/38 and 72/74: the same evaluation
 - 0 vs 41: [rewind](https://github.com/karimhoceine2-netizen/rewind) `docs/RESULTS.md`
 
 No framework, no build step, no analytics, no cookies, no contact form. The LeadFlow and Dossier Compleet screenshots use demo data.
@@ -24,12 +23,13 @@ Framework preset **Other**, no build command, output directory **dist** (already
 
 ## Structure
 
-- `dist/index.html`: content and semantic structure
-- `dist/styles.css`: layout, tokens, focus states, reduced-motion support
-- `dist/script.js`: hero dot field (Canvas 2D), stacking panels, live panel demos, list previews, copy-email button
-- `dist/assets/`: favicon, link-preview image, CV, fonts and two screenshots
+- `dist/index.html`: home page, content and semantic structure
+- `dist/home.css`, `dist/home.js`: layout, scroll and pointer motion, reduced-motion version
+- `dist/sim.js`: the crash simulation (Canvas 2D, a simplified model of Rewind)
+- `dist/<case>/index.html`: one page per project, styled by `styles.css` and `theme.css`, with `case.js`
+- `dist/assets/`: favicon, link-preview image, CV, fonts and screenshots
 
-Fonts: Instrument Sans and Geist Mono, self-hosted in `dist/assets/fonts/` (SIL Open Font License, see `LICENSE.txt` there). The site makes no third-party requests.
+Fonts: Archivo and Geist Mono, self-hosted in `dist/assets/fonts/` (SIL Open Font License, see the license files there). The site makes no third-party requests.
 
 CV: `dist/assets/CV_Karim_Hoceine_EN.pdf` and `CV_Karim_Hoceine_NL.pdf` (without phone number).
 

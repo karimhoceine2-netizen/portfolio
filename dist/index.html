@@ -2,271 +2,258 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Karim Hoceine — I build AI that shows its work</title>
-  <meta name="description" content="Karim Hoceine, AI student at VU Amsterdam. A crash-safe agent runtime, a Dutch RAG system that finds the right source for 73 of 74 questions, and an outreach workflow with human review.">
-  <meta name="theme-color" content="#EEEDE9">
+  <meta name="description" content="Karim Hoceine, AI student at VU Amsterdam and founder of Magnifize. Crash one of my systems in your browser and watch it recover.">
+  <meta name="theme-color" content="#E9EBEF">
   <link rel="canonical" href="https://portfolio-navy-nine-2twekudjjz.vercel.app/">
   <!-- Social preview (LinkedIn, WhatsApp) -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Karim Hoceine — I build AI that shows its work">
-  <meta property="og:description" content="AI student at VU Amsterdam. A crash-safe agent runtime, a Dutch RAG system that finds the right source for 73 of 74 questions, and the numbers behind them.">
-  <meta property="og:image" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/assets/og.png">
+  <meta property="og:description" content="AI student at VU Amsterdam and founder of Magnifize. Crash one of my systems in your browser and watch it recover.">
+  <meta property="og:image" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/assets/og-v3.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="home.css">
+  <script>document.documentElement.classList.add("js");if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("calm")</script>
 </head>
-<body>
+<!-- Contact address: change it here once, every link and button on this page follows. -->
+<body data-email="karimhoceine2@gmail.com">
   <a class="skip" href="#work">Skip to work</a>
 
-  <header class="nav" id="nav">
-    <a class="nav-name" href="#top" aria-label="Karim Hoceine, back to top"><span class="roll" data-text="Karim Hoceine">Karim Hoceine</span></a>
-    <nav class="nav-links" aria-label="Main">
-      <a href="#work"><span class="roll" data-text="Work">Work</span></a>
-      <a href="#more"><span class="roll" data-text="Projects">Projects</span></a>
-      <a href="#about"><span class="roll" data-text="About">About</span></a>
-      <a href="#contact"><span class="roll" data-text="Contact">Contact</span></a>
-    </nav>
-    <div class="nav-meta"><p class="nav-status"><span class="dot" aria-hidden="true"></span><span>Available · AMS <time id="clock">--:--</time></span></p><a class="nav-cv" href="assets/CV_Karim_Hoceine_EN.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
-  </header>
-
   <main id="top">
-    <!-- Hero -->
-    <section class="hero" aria-labelledby="hero-title">
-      <canvas class="field" id="field" aria-hidden="true"></canvas>
-      <div class="hero-meta">
-        <p>AI student<br><span>VU Amsterdam</span></p>
-        <p>Founder<br><span>Magnifize</span></p>
-        <p>Open to part-time roles<br><span>16–24 h a week</span></p>
-      </div>
-      <h1 class="hero-title" id="hero-title" data-split="blur">I build AI that <em>shows its work.</em></h1>
-      <div class="hero-foot">
-        <p class="hero-sub" data-reveal>I’m Karim. I study Artificial Intelligence and spend my evenings building the systems I read about, then testing whether they really hold up. <a class="sub-link" href="#about">More about me ↓</a></p>
-        <ul class="hero-proof" aria-label="Three results">
-          <li data-reveal><b>73/74</b><span>right source in top 5</span></li>
-          <li data-reveal><b>0 vs 41</b><span>double refunds after crashes</span></li>
-          <li data-reveal><b>10/11</b><span>AI-judge verdicts held up by hand</span></li>
-        </ul>
-        <a class="scroll-cue" href="#work">Scroll <span aria-hidden="true">↓</span></a>
+    <!-- Hero: a tile with real work that grows into the crash test -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="pin">
+        <header class="top">
+          <a class="top-name" href="#top">Karim Hoceine</a>
+          <nav aria-label="Main">
+            <a href="#work">Work</a><a href="#clients">Clients</a><a href="#about">About</a><a href="#contact">Contact</a>
+          </nav>
+          <a class="pill pill-ink" href="assets/CV_Karim_Hoceine_EN.pdf" download>Download CV</a>
+        </header>
+
+        <div class="hero-side">
+          <p><b>AI student</b>VU Amsterdam</p>
+          <p><b>Founder</b>Magnifize</p>
+          <p><b>Open to part-time roles</b>16–24 h a week</p>
+        </div>
+
+        <h1 class="hero-title" id="hero-title" aria-label="I build AI that shows its work."><span class="hl hl-1" aria-hidden="true">I build AI that</span><span class="hl hl-2" aria-hidden="true">shows its work.</span></h1>
+
+        <div class="hero-foot">
+          <p>I’m Karim. I study Artificial Intelligence, build systems for real clients, and test whether they hold up when things go wrong.</p>
+          <p class="hero-hint" aria-hidden="true">Scroll to try one yourself</p>
+        </div>
+
+        <div class="stage" id="stage">
+          <canvas id="sim" aria-hidden="true"></canvas>
+          <div class="reel" id="reel" aria-hidden="true">
+            <img src="assets/rewind/rewind-debugger.jpg" alt="" data-name="Rewind" class="on">
+            <img data-src="assets/previews/mizaan-site.jpg" alt="" data-name="Mizaan Jeugd &amp; Gezin">
+            <img data-src="assets/previews/magnifize-assistant.jpg" alt="" data-name="Magnifize assistant">
+            <img data-src="assets/previews/saba-site.jpg" alt="" data-name="SABA Exposure">
+            <img data-src="assets/rewind/rewind-fork.jpg" alt="" data-name="Rewind, time machine">
+            <img data-src="assets/previews/ivso-site.jpg" alt="" data-name="IVSO Instituut">
+            <img data-src="assets/previews/mizaan-app-overzicht.jpg" alt="" data-name="LeadFlow for Mizaan">
+            <span class="reel-name" id="reel-name">Rewind</span>
+          </div>
+          <div class="stage-ui" id="stage-ui">
+            <div class="stage-copy">
+              <h2>Go on, crash it.</h2>
+              <p>Eight computers are paying out 1,000 refunds. Click one to switch it off mid-payment, and watch whether anyone gets paid twice.</p>
+              <div class="stage-controls">
+                <div class="seg" role="group" aria-label="Which system runs the refunds">
+                  <button type="button" data-mode="rewind" aria-pressed="true">With Rewind</button>
+                  <button type="button" data-mode="normal" aria-pressed="false">Normal agent</button>
+                </div>
+                <button type="button" class="pill pill-crash" id="crash">Crash one</button>
+                <button type="button" class="pill pill-ghost" id="pause">Pause</button>
+              </div>
+            </div>
+            <dl class="stage-count">
+              <div><dt>Crashes</dt><dd id="c-crash">0</dd></div>
+              <div><dt>Refunds paid</dt><dd id="c-paid">0</dd></div>
+              <div class="c-twice"><dt>Paid twice</dt><dd id="c-twice">0</dd></div>
+            </dl>
+            <p class="stage-note"><span>One square is one customer. This is a simplified simulation.</span> In the real test, both paid 1,000 refunds while a computer was switched off every tenth of a second. Rewind paid <b>0</b> customers twice, a normal agent <b>41</b>. <a href="rewind/">Read how it works</a></p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Work -->
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div class="section-head">
-        <p class="label">Selected work <span>(04)</span></p>
-        <h2 id="work-title" data-split="rise">Four systems, <em>built to hold up.</em></h2>
-      </div>
+    <!-- What an employer gets -->
+    <section class="hand" aria-labelledby="hand-title">
+      <h2 id="hand-title" data-rise>What you can hand me</h2>
+      <ul class="hand-list">
+        <li><a href="rewind/"><b>A backend that can’t afford mistakes</b><span>1,000 refunds, 240 forced crashes, nobody paid twice.</span><i>Rewind</i></a></li>
+        <li><a href="dutch-government-rag/"><b>The question “is our AI actually right?”</b><span>The right page in the top 5 for 73 of 74 questions, and I checked 11 of the AI grader’s verdicts by hand.</span><i>Dutch government RAG</i></a></li>
+        <li><a href="multiple-leadflow/"><b>A process to automate, with a person in charge</b><span>218 automated tests. 0 emails sent without someone reading them first.</span><i>Multiple Leadflow</i></a></li>
+        <li><a href="#clients"><b>Something a client will really use</b><span>Three live websites and a custom app for organisations in the Netherlands.</span><i>Client work</i></a></li>
+      </ul>
+    </section>
 
-      <div class="stack">
-        <!-- Rewind -->
-        <article class="card" style="--i:0" aria-labelledby="t-rewind" data-demo="rewind">
-          <div class="card-inner">
-            <div class="card-text">
-              <p class="card-index">01 <span>AI agent runtime · 2026</span></p>
+    <!-- Work: sideways track on large screens, a normal column on small ones -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work-pin">
+        <div class="work-head">
+          <h2 id="work-title">Four systems, built to hold up</h2>
+          <div class="work-bar" aria-hidden="true"><i id="work-bar"></i></div>
+        </div>
+        <div class="track" id="track">
+          <article class="panel p-rewind" aria-labelledby="t-rewind">
+            <div class="panel-text">
+              <p class="kind">AI agent runtime</p>
               <h3 id="t-rewind">Rewind</h3>
               <p class="lede">If an AI agent crashes halfway through a refund, the customer still gets paid exactly once.</p>
-              <p class="body">Rewind writes down every step an AI agent takes. After a crash, another computer picks up where the first one stopped, instead of starting over. You can also rewind any run and try it with different instructions, without anything real happening.</p>
-              <ul class="tags"><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>Fastify</li><li>React</li></ul>
-              <a class="card-link" href="rewind/" data-cursor="Read the case">Read the case <span aria-hidden="true">→</span></a>
+              <p>It writes down every step, so another computer can pick up where the first one stopped. You can also rewind a past run and try it with different instructions, without anything real happening.</p>
+              <p class="tech">TypeScript, Node.js, PostgreSQL, Fastify, React</p>
+              <div class="links"><a class="pill pill-white" href="rewind/">Read the case</a><a class="tlink" href="https://github.com/karimhoceine2-netizen/rewind">See the code</a></div>
             </div>
-            <div class="card-vis">
-              <div class="term" aria-label="Terminal: a worker is killed during a refund and another worker finishes it once">
-                <p class="term-bar"><i></i><i></i><i></i><span>rewind — demo:crash</span></p>
-                <ol class="term-lines">
-                  <li><span class="t-dim">$</span> npm run demo:crash</li>
-                  <li>refund order A-100</li>
-                  <li><span class="t-hot">kill -9 worker-1</span> <span class="t-dim">after the refund, before it was recorded</span></li>
-                  <li>worker-2 takes over the run</li>
-                  <li>refunds: 1 &nbsp; emails: 1 &nbsp;<span class="t-volt">✓ exactly once</span></li>
-                </ol>
-              </div>
-              <div class="versus">
-                <p class="versus-cap">Chaos test · 1,000 refund runs · 8 workers · a worker killed every 100 ms</p>
-                <table>
-                  <thead><tr><th scope="col"><span class="sr">Measure</span></th><th scope="col">Rewind</th><th scope="col">Naive loop</th></tr></thead>
-                  <tbody>
-                    <tr><th scope="row">Orders refunded twice</th><td class="good" data-count="0">0</td><td data-count="41">41</td></tr>
-                    <tr><th scope="row">Customers emailed twice</th><td class="good" data-count="0">0</td><td data-count="110">110</td></tr>
-                    <tr><th scope="row">Invariant violations</th><td class="good" data-count="0">0</td><td data-count="151">151</td></tr>
-                  </tbody>
-                </table>
-                <p class="receipt">rewind/docs/RESULTS.md</p>
-              </div>
+            <div class="panel-vis vis-shot">
+              <div class="shot-3d" data-tilt><img src="assets/rewind/rewind-fork.jpg" width="1600" height="850" loading="lazy" alt="Rewind debugger: the original run refunds the order, the same run with new instructions offers a voucher instead"></div>
+              <p class="cap">Left: what happened. Right: the same run with other instructions.</p>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- RAG -->
-        <article class="card" style="--i:1" aria-labelledby="t-rag" data-demo="rag">
-          <div class="card-inner">
-            <div class="card-text">
-              <p class="card-index">02 <span>Retrieval &amp; evaluation · 2026</span></p>
+          <article class="panel p-rag" aria-labelledby="t-rag">
+            <div class="panel-text">
+              <p class="kind">Search and evaluation</p>
               <h3 id="t-rag">Dutch government RAG</h3>
-              <p class="lede">Answers Dutch questions from Rijksoverheid.nl, cites its sources, and says so when it doesn’t know.</p>
-              <p class="body">I tested four ways of finding the right page on 112 questions. A second AI graded the answers, and I checked that grader by hand. It runs online with spending limits, and every code change is tested automatically.</p>
-              <ul class="tags"><li>Python</li><li>FastAPI</li><li>sentence-transformers</li><li>scikit-learn</li><li>Cloud Run</li></ul>
-              <a class="card-link" href="dutch-government-rag/" data-cursor="Read the case">Read the case <span aria-hidden="true">→</span></a>
+              <p class="lede">Answers Dutch questions from Rijksoverheid.nl, links its sources, and says so when it doesn’t know.</p>
+              <p>I tested four ways of finding the right page on 112 questions. A second AI graded the answers. Then I checked that grader myself: 10 of 11 verdicts held up.</p>
+              <p class="tech">Python, FastAPI, sentence-transformers, Docker, Cloud Run</p>
+              <div class="links"><a class="pill pill-white" href="dutch-government-rag/">Read the case</a><a class="tlink" href="https://github.com/karimhoceine2-netizen/rag-nl-overheid">See the code</a></div>
             </div>
-            <div class="card-vis">
-              <div class="metrics">
-                <p class="metrics-head"><span>evals.report</span><span>question set v2 · 112</span></p>
-                <ul>
-                  <li style="--v:.986"><span>Right source in top 5</span><b data-frac="73/74">73/74</b><i></i></li>
-                  <li style="--v:.973"><span>Grounded answers · LLM judge</span><b data-frac="72/74">72/74</b><i></i></li>
-                  <li style="--v:.986"><span>Correct citation</span><b data-frac="71/72">71/72</b><i></i></li>
-                  <li style="--v:.921"><span>Correctly refused</span><b data-frac="35/38">35/38</b><i></i></li>
-                </ul>
-                <p class="metrics-note">Judge checked by hand: <b>10 of 11</b> verdicts held up. A classifier for “can I answer this?” scored F1 0.76 against 0.73 for a simple threshold. Too close to ship, so I didn’t.</p>
-                <p class="receipt">rag-nl-overheid/evals/results/</p>
-              </div>
+            <div class="panel-vis vis-dots">
+              <div class="dots" id="dots-a" role="img" aria-label="74 questions with an answer: the right page was found for 73, missed for 1"></div>
+              <p class="dots-l"><b>73 of 74</b> right page found in the top 5</p>
+              <div class="dots" id="dots-b" role="img" aria-label="38 questions without an answer: 35 correctly refused, 3 not"></div>
+              <p class="dots-l"><b>35 of 38</b> said “I don’t know” when it should</p>
+              <p class="cap">One dot is one test question.</p>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Multiple Leadflow -->
-        <article class="card" style="--i:2" aria-labelledby="t-mlg" data-demo="flow">
-          <div class="card-inner">
-            <div class="card-text">
-              <p class="card-index">03 <span>B2B automation · private system</span></p>
+          <article class="panel p-mlg" aria-labelledby="t-mlg">
+            <div class="panel-text">
+              <p class="kind">Private system for my own studio</p>
               <h3 id="t-mlg">Multiple Leadflow Generator</h3>
-              <p class="lede">Finds companies that could use my studio’s help and writes a first email for each. A person checks every email before it goes anywhere.</p>
-              <p class="body">The research and the proposed email sit together in one dashboard, with a source for every fact. Nothing is sent automatically.</p>
-              <ul class="tags"><li>Research</li><li>Source checks</li><li>Human review</li><li>Gmail</li></ul>
-              <a class="card-link" href="multiple-leadflow/" data-cursor="Read the case">Read the case <span aria-hidden="true">→</span></a>
-              <p class="card-private"><span class="lock" aria-hidden="true"></span>Private system I built and use for my own studio, Magnifize. No public code.</p>
+              <p class="lede">Finds companies my studio could help and drafts a first email for each. A person reads every one.</p>
+              <p>The research and the proposed email sit in one dashboard, with a source for every fact. Anything it isn’t sure about is flagged. Nothing is sent automatically.</p>
+              <p class="tech">Node.js, Claude API, Brave Search, Google Apps Script</p>
+              <div class="links"><a class="pill pill-ink" href="multiple-leadflow/">Read the case</a></div>
             </div>
-            <div class="card-vis">
-              <ol class="flow" aria-label="Workflow steps">
-                <li><b>Research</b><span>Find organisations for the selected audience.</span></li>
-                <li><b>Check sources</b><span>Every claim in the message points to evidence.</span></li>
-                <li><b>Review</b><span>A person reads the lead and the proposed copy.</span></li>
-                <li><b>Prepare Gmail draft</b><span>The draft waits in Gmail for the operator.</span></li>
-              </ol>
-              <p class="flow-status"><span class="dot" aria-hidden="true"></span><span id="flow-status">Waiting for review</span></p>
+            <div class="panel-vis vis-mail">
+              <div class="mail-card" data-tilt>
+                <p class="mail-top">Draft for review</p>
+                <p class="mail-line"><mark class="m-src">source</mark>Every fact links to the page it came from.</p>
+                <p class="mail-line"><mark class="m-ask">unsure</mark>Anything the assistant doubts is flagged for the reader.</p>
+                <p class="mail-line"><mark class="m-src">allowed</mark>Permission to email is checked separately.</p>
+                <p class="mail-btns"><span>Edit and send myself</span><span>Skip</span></p>
+              </div>
+              <p class="cap">Illustration. The real dashboard is private.</p>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Agentic SEO workflow -->
-        <article class="card" style="--i:3" aria-labelledby="t-seo">
-          <div class="card-inner">
-            <div class="card-text">
-              <p class="card-index">04 <span>AI agent · November 2026</span></p>
+          <article class="panel p-seo" aria-labelledby="t-seo">
+            <div class="panel-text">
+              <p class="kind">AI agent</p>
               <h3 id="t-seo">Agentic SEO workflow</h3>
-              <p class="lede">An AI agent that makes a local business website a little easier to find every week, and never publishes anything without the owner’s click.</p>
-              <p class="body">Every week it measures how often a business is mentioned, picks one improvement and builds a preview. The owner gets an email and decides: publish or reject.</p>
-              <ul class="tags"><li>AI agent</li><li>Claude API</li><li>Cloudflare</li><li>Human-in-the-loop</li></ul>
-              <a class="card-link" href="agentic-seo-workflow/" data-cursor="Read the case">Read the case <span aria-hidden="true">→</span></a>
+              <p class="lede">Makes a local business a little easier to find every week, and never publishes without the owner’s click.</p>
+              <p>It measures how often a business is mentioned, picks one improvement and builds a preview. The owner decides. Tested on a copy of magnifize.nl, not running for clients.</p>
+              <p class="tech">Claude API, Cloudflare</p>
+              <div class="links"><a class="pill pill-white" href="agentic-seo-workflow/">Read the case</a><a class="tlink" href="https://zichtbaarheid-demo.karimhoceine2.workers.dev">Open the demo</a></div>
             </div>
-            <div class="card-vis">
-              <ol class="flow" style="--p:.75" aria-label="One week of the agent">
-                <li class="done"><b>Measure</b><span>Count how often AI assistants mention the business.</span></li>
-                <li class="done"><b>Choose</b><span>Pick one improvement from checked facts only.</span></li>
-                <li class="done"><b>Check</b><span>A critic AI and fixed rules check every fact.</span></li>
-                <li class="now"><b>Owner decides</b><span>One click: publish or reject.</span></li>
-                <li><b>Verify</b><span>Check the live site, roll back on errors.</span></li>
+            <div class="panel-vis vis-week">
+              <ol class="week" id="week">
+                <li class="done"><b>Measure</b><span>How often is the business mentioned?</span></li>
+                <li class="done"><b>Choose</b><span>One improvement, checked facts only.</span></li>
+                <li class="done"><b>Check</b><span>A second AI and fixed rules go over it.</span></li>
+                <li class="now"><b>You decide</b><span id="week-msg" aria-live="polite">Be the owner. Publish this change?</span></li>
+                <li><b>Verify</b><span id="week-end">Check the live site, undo on errors.</span></li>
               </ol>
-              <p class="shot-note">Own project · tested on a test copy of magnifize.nl, not running for clients</p>
+              <div class="week-btns"><button type="button" class="pill pill-white" data-week="yes">Publish</button><button type="button" class="pill pill-ghost" data-week="no">Reject</button></div>
             </div>
-          </div>
-        </article>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- More -->
-    <section class="more" id="more" aria-labelledby="more-title">
-      <div class="section-head">
-        <p class="label">More work <span>(07)</span></p>
-        <h2 id="more-title" data-split="rise">Also built: <em>demos and client work.</em></h2>
-      </div>
-      <ul class="rows">
-        <li><a class="row" href="leadflow/" data-preview="assets/leadflow-dashboard.jpg"><span class="r-name">LeadFlow</span><span class="r-desc">A contact form and simple CRM where no request gets lost or handled twice, even when something breaks. Demo data.</span><span class="r-kind">Case · code</span><span class="r-go" aria-hidden="true">→</span></a></li>
-        <li><a class="row" href="dossier-compleet/" data-preview="assets/dossier-dashboard.jpg"><span class="r-name">Dossier Compleet</span><span class="r-desc">Collects documents from an office’s clients, checks them with clear rules and sends reminders. Unclear cases go to a person. Demo data.</span><span class="r-kind">Case · code</span><span class="r-go" aria-hidden="true">→</span></a></li>
-        <li><a class="row" href="magnifize-assistant/" data-preview="assets/previews/magnifize-assistant.jpg"><span class="r-name">Magnifize assistant</span><span class="r-desc">Answers visitor questions on magnifize.nl and hands over to a person when it should.</span><span class="r-kind">Live chatbot</span><span class="r-go" aria-hidden="true">→</span></a></li>
-        <li><a class="row" href="leadflow-for-mizaan/" data-preview="assets/previews/mizaan-app-overzicht.jpg"><span class="r-name">LeadFlow for Mizaan</span><span class="r-desc">Helps a youth-care organisation find schools and partners and write personal emails in Gmail. Nothing is sent without the owner.</span><span class="r-kind">Client app</span><span class="r-go" aria-hidden="true">→</span></a></li>
-        <li><a class="row" href="https://mizaanjeugdgezin.nl" data-preview="assets/previews/mizaan-site.jpg"><span class="r-name">Mizaan Jeugd &amp; Gezin</span><span class="r-desc">Twelve pages for a youth-care organisation, with SEO and a feedback form.</span><span class="r-kind">Website</span><span class="r-go" aria-hidden="true">↗</span></a></li>
-        <li><a class="row" href="https://sabaexposure.nl/" data-preview="assets/previews/saba-site.jpg"><span class="r-name">SABA Exposure</span><span class="r-desc">A bilingual site, Dutch and English, for a short-form video agency.</span><span class="r-kind">Website</span><span class="r-go" aria-hidden="true">↗</span></a></li>
-        <li><a class="row" href="https://ivso-instituut.nl/" data-preview="assets/previews/ivso-site.jpg"><span class="r-name">IVSO Instituut</span><span class="r-desc">Trainings, programmes and an expert network for a training institute.</span><span class="r-kind">Website</span><span class="r-go" aria-hidden="true">↗</span></a></li>
+    <!-- Clients and own products -->
+    <section class="clients" id="clients" aria-labelledby="clients-title">
+      <h2 id="clients-title" data-rise>Built for real clients</h2>
+      <p class="sec-sub">Through Magnifize, the studio I run next to my studies.</p>
+      <ul class="grid grid-2">
+        <li><a class="shot" href="https://mizaanjeugdgezin.nl"><span class="frame" style="--bg:url(assets/previews/mizaan-site.jpg)"><img data-tilt src="assets/previews/mizaan-site.jpg" width="1280" height="800" loading="lazy" alt="Homepage of Mizaan Jeugd &amp; Gezin"></span><b>Mizaan Jeugd &amp; Gezin</b><span class="d">Twelve pages for a youth-care organisation, with SEO and a feedback form.</span></a></li>
+        <li><a class="shot" href="leadflow-for-mizaan/"><span class="frame" style="--bg:url(assets/previews/mizaan-app-overzicht.jpg)"><img data-tilt src="assets/previews/mizaan-app-overzicht.jpg" width="1280" height="800" loading="lazy" alt="Overview screen of the LeadFlow app for Mizaan, with demo data"></span><b>LeadFlow for Mizaan</b><span class="d">An app that helps them find schools and partners and write personal emails. The owner sends every one.</span></a></li>
+        <li><a class="shot" href="https://sabaexposure.nl/"><span class="frame" style="--bg:url(assets/previews/saba-site.jpg)"><img data-tilt src="assets/previews/saba-site.jpg" width="1280" height="800" loading="lazy" alt="Homepage of SABA Exposure"></span><b>SABA Exposure</b><span class="d">A site in Dutch and English for a short-form video agency.</span></a></li>
+        <li><a class="shot" href="https://ivso-instituut.nl/"><span class="frame" style="--bg:url(assets/previews/ivso-site.jpg)"><img data-tilt src="assets/previews/ivso-site.jpg" width="1280" height="800" loading="lazy" alt="Homepage of IVSO Instituut"></span><b>IVSO Instituut</b><span class="d">Trainings, programmes and an expert network for a training institute.</span></a></li>
       </ul>
-      <div class="preview" id="preview" aria-hidden="true"><img alt="" src="assets/leadflow-dashboard.jpg" width="340" height="213"></div>
+      <h3 class="grid-title">My own products and demos</h3>
+      <ul class="grid grid-3">
+        <li><a class="shot" href="magnifize-assistant/"><span class="frame" style="--bg:url(assets/previews/magnifize-assistant.jpg)"><img data-tilt src="assets/previews/magnifize-assistant.jpg" width="1280" height="800" loading="lazy" alt="The Magnifize assistant open on magnifize.nl"></span><b>Magnifize assistant</b><span class="d">Live chatbot on magnifize.nl that hands over to a person when it should.</span></a></li>
+        <li><a class="shot" href="leadflow/"><span class="frame" style="--bg:url(assets/leadflow-dashboard.jpg)"><img data-tilt src="assets/leadflow-dashboard.jpg" width="1280" height="987" loading="lazy" alt="LeadFlow dashboard with demo data"></span><b>LeadFlow</b><span class="d">A contact form and simple CRM where no request gets lost or handled twice. Demo data.</span></a></li>
+        <li><a class="shot" href="dossier-compleet/"><span class="frame" style="--bg:url(assets/dossier-dashboard.jpg)"><img data-tilt src="assets/dossier-dashboard.jpg" width="1280" height="1297" loading="lazy" alt="Dossier Compleet dashboard with demo data"></span><b>Dossier Compleet</b><span class="d">Collects documents from an office’s clients and sends reminders. Demo data.</span></a></li>
+      </ul>
     </section>
 
     <!-- About -->
     <section class="about" id="about" aria-labelledby="about-title">
-      <div class="about-side">
-        <p class="label" id="about-title">About me</p>
-        <p class="about-name">Karim Hoceine</p>
-        <p class="about-role">AI student · founder of Magnifize<br>Amstelveen, the Netherlands</p>
-      </div>
-      <div class="about-body">
-        <p class="scrub" data-scrub>I love the moment a system works for a reason I can explain. I build with AI coding tools every day: I decide what we make, then read, run and test every part of it. Next to my studies I run Magnifize, a small studio where I build chatbots, automations and websites for real clients. I’ve also worked busy kitchen shifts and delivery rounds, so I know what it means to show up and get it done.</p>
-
-        <div class="about-cols">
-          <div data-reveal>
-            <h3>How I work</h3>
-            <p>I use Claude Code and Codex every day, and I treat their output as a draft. I read it, run it and measure it. That is why my projects come with numbers: I checked my LLM judge by hand, and I left a classifier out because it barely beat a simple threshold.</p>
-          </div>
-          <div data-reveal>
-            <h3>Right now</h3>
-            <p>I’m in my first year of the BSc Artificial Intelligence at VU Amsterdam. Next to that I run Magnifize and work evening shifts in a kitchen. My real client work is where I learn how software behaves outside a demo.</p>
-          </div>
-          <div data-reveal>
-            <h3>What I’m looking for</h3>
-            <p>A part-time role of 16 to 24 hours a week in a tech or AI team, where I can ship real work next to experienced people and keep learning fast.</p>
-          </div>
+      <h2 class="sr" id="about-title">About Karim</h2>
+      <p class="scrub" id="scrub">I love the moment a system works for a reason I can explain. I build with AI coding tools every day: I decide what we make, then read, run and test every part of it.</p>
+      <div class="about-grid">
+        <div>
+          <h3>How I work</h3>
+          <p>I use Claude Code and Codex daily and treat their output as a draft. I read it, run it and measure it. That is why my projects come with numbers, and why I left a classifier out when it barely beat a simple rule.</p>
+          <h3>What I’m looking for</h3>
+          <p>A part-time role of 16 to 24 hours a week in a tech or AI team, where I can ship real work next to experienced people and keep learning fast.</p>
         </div>
-
-        <h3 class="path-title" data-reveal>Path so far</h3>
         <ol class="path">
-          <li data-reveal><span class="p-when">2026 – now</span><span class="p-what"><b>Magnifize</b>Founder. Chatbots, automations and websites for real clients.</span></li>
-          <li data-reveal><span class="p-when">2026 – now</span><span class="p-what"><b>BSc Artificial Intelligence, VU Amsterdam</b>Through the degree I learn how AI systems work myself, so I don’t depend on LLMs. Machine learning, computational thinking in Python.</span></li>
-          <li data-reveal><span class="p-when">Late 2025 – now</span><span class="p-what"><b>Kitchen and service staff, Eazie</b>Busy shifts in Amstelveen next to my studies.</span></li>
-          <li data-reveal><span class="p-when">Late 2024 – late 2025</span><span class="p-what"><b>Delivery driver, Packbirds</b>On time, every round.</span></li>
-          <li data-reveal><span class="p-when">2020 – 2026</span><span class="p-what"><b>Gymnasium, Amstelveen College</b>Economics &amp; Society profile.</span></li>
+          <li><span>2026 – now</span><p><b>Founder, Magnifize</b>Chatbots, automations and websites for real clients.</p></li>
+          <li><span>2026 – now</span><p><b>BSc Artificial Intelligence, VU Amsterdam</b>Machine learning, computational thinking in Python.</p></li>
+          <li><span>Late 2025 – now</span><p><b>Kitchen and service staff, Eazie</b>Busy shifts next to my studies.</p></li>
+          <li><span>Late 2024 – late 2025</span><p><b>Delivery driver, Packbirds</b>On time, every round.</p></li>
+          <li><span>2020 – 2026</span><p><b>Gymnasium, Amstelveen College</b>Economics &amp; Society profile.</p></li>
         </ol>
-
-        <dl class="facts">
-          <div data-reveal><dt>Working with</dt><dd>Python · TypeScript · FastAPI · PostgreSQL · Docker · Cloud Run</dd></div>
-          <div data-reveal><dt>AI work</dt><dd>RAG · LLM evaluation · agents · n8n automations</dd></div>
-          <div data-reveal><dt>Languages</dt><dd>Dutch (fluent) · English (fluent, C1–C2)</dd></div>
-          <div data-reveal><dt>Availability</dt><dd>Part-time, 16–24 h a week</dd></div>
-        </dl>
-        <p class="about-cta" data-reveal><a href="assets/CV_Karim_Hoceine_EN.pdf" download>Download my CV ↓</a> <a href="#contact">Get in touch →</a></p>
       </div>
+      <dl class="facts">
+        <div><dt>Working with</dt><dd>Python, TypeScript, FastAPI, PostgreSQL, Docker, Cloud Run</dd></div>
+        <div><dt>AI work</dt><dd>RAG, LLM evaluation, agents, n8n automations</dd></div>
+        <div><dt>Languages</dt><dd>Dutch (fluent), English (fluent, C1–C2)</dd></div>
+      </dl>
     </section>
 
     <!-- Contact -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <p class="label">Say hi</p>
-      <h2 id="contact-title" data-split="rise">Have a role or a project? <em>Let’s talk.</em></h2>
-      <a class="mail" href="mailto:karimhoceine2@gmail.com" data-cursor="Write me">karimhoceine2@gmail.com</a>
-      <div class="contact-actions">
-        <button class="btn btn-ink magnetic" type="button" id="copy" data-email="karimhoceine2@gmail.com"><span>Copy email</span></button>
-        <a class="btn magnetic" href="assets/CV_Karim_Hoceine_EN.pdf" download><span>CV · English</span></a>
-        <a class="btn magnetic" href="assets/CV_Karim_Hoceine_NL.pdf" download><span>CV · Nederlands</span></a>
-        <a class="btn magnetic" href="https://linkedin.com/in/karim-hoceine-62ab76440"><span>LinkedIn ↗</span></a>
-        <a class="btn magnetic" href="https://github.com/karimhoceine2-netizen"><span>GitHub ↗</span></a>
+      <div class="say" id="say"><h2 id="contact-title">Let’s talk.</h2><canvas id="say-canvas" aria-hidden="true"></canvas></div>
+      <div class="contact-row">
+        <p>Have a role or a project? I’m based in Amstelveen and happy to come by.</p>
+        <a class="mail" data-mail data-mail-text href="#contact">Email me</a>
       </div>
-      <p class="contact-sub">I’m based in Amstelveen and happy to come by.</p>
+      <div class="contact-btns">
+        <button type="button" class="pill pill-white" id="copy">Copy email</button>
+        <a class="pill pill-ghost" href="assets/CV_Karim_Hoceine_EN.pdf" download>CV in English</a>
+        <a class="pill pill-ghost" href="assets/CV_Karim_Hoceine_NL.pdf" download>CV in Dutch</a>
+        <a class="pill pill-ghost" href="https://linkedin.com/in/karim-hoceine-62ab76440">LinkedIn</a>
+        <a class="pill pill-ghost" href="https://github.com/karimhoceine2-netizen">GitHub</a>
+      </div>
+      <footer><p>© 2026 Karim Hoceine</p><p>No cookies, no tracking.</p></footer>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="footer-row">
-      <p>© 2026 Karim Hoceine</p>
-      <p>No cookies, no tracking.</p>
-      <p><a href="https://github.com/karimhoceine2-netizen/portfolio">Source ↗</a></p>
-    </div>
-    <p class="footer-name" aria-hidden="true">Karim Hoceine</p>
-  </footer>
-
-  <div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+  <div class="dock" id="dock">
+    <a class="dock-name" href="#top">Karim Hoceine</a>
+    <span class="dock-state"><i aria-hidden="true"></i>Open to part-time roles</span>
+    <a class="dock-btn" href="assets/CV_Karim_Hoceine_EN.pdf" download>CV</a>
+    <a class="dock-btn dock-main" data-mail href="#contact">Email me</a>
+  </div>
   <p class="toast" id="toast" role="status" aria-live="polite"></p>
-  <script src="script.js" defer></script>
+
+  <script src="sim.js" defer></script>
+  <script src="home.js" defer></script>
 </body>
 </html>
