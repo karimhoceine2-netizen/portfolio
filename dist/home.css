@@ -207,7 +207,9 @@ mark.m-ask { background: var(--ink); }
 .soon-copy .soon-state { display: inline-flex; align-items: center; min-height: 32px; padding: 0 14px; border-radius: 999px; background: #f6f1e7; color: #1f4d3a; font-size: 15px; font-weight: 600; }
 .soon h2 { margin: 8px 0 6px; font-size: clamp(44px, 6vw, 96px); font-weight: 700; font-stretch: 108%; line-height: 0.94; letter-spacing: -0.05em; color: #f6f1e7; }
 .soon-copy .soon-lead { font-size: clamp(20px, 1.8vw, 27px); font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; color: #f6f1e7; text-wrap: balance; }
-.soon-now { margin-top: 10px; }
+.soon-parts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px clamp(18px, 2vw, 32px); width: 100%; margin-top: 10px; padding: 20px 0; border-block: 1px solid rgba(246, 241, 231, 0.24); }
+.soon-parts b { display: block; color: #f6f1e7; font-weight: 600; }
+.soon-now { margin-top: 6px; }
 .soon-now b { display: block; color: #f6f1e7; font-weight: 600; }
 .soon-tech { font-size: 15px; }
 .page { container-type: inline-size; padding: clamp(20px, 2.6vw, 40px); border-radius: 22px; background: #f6f1e7; color: #17231c; box-shadow: 0 30px 70px rgba(0, 0, 0, 0.28); }
@@ -223,7 +225,10 @@ mark.m-ask { background: var(--ink); }
 .gloss-word b { font-size: clamp(28px, 2.6vw, 40px); font-weight: 700; letter-spacing: -0.035em; line-height: 1.1; color: #17231c; }
 .gloss-root { display: flex; align-items: center; gap: 12px; }
 .gloss-root [lang="ar"] { font: 400 26px/1.4 "Scheherazade New", "Geeza Pro", serif; color: #1f4d3a; }
-.page-full { margin-top: 14px; font-weight: 600; }
+.gloss-root b, .gloss-job b { color: #17231c; font-weight: 600; }
+.gloss-root b { margin-right: 6px; }
+.gloss-job b { display: block; }
+.page-full { margin-top: 18px; font-weight: 600; }
 .soon-cap { margin-top: 16px; font-size: 14px; color: #d3ddd2; }
 .soon :focus-visible { outline-color: #1f4d3a; }
 

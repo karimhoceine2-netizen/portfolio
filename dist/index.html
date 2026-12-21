@@ -207,9 +207,14 @@
         <div class="soon-copy">
           <p class="soon-state">On the way</p>
           <h2 id="soon-title">al-Qira’a</h2>
-          <p class="soon-lead">An app that helps you read Arabic books, one word at a time.</p>
-          <p>Take a photo of a page and tap a word you don’t know. You see what it means in that sentence, and the app brings it back later so you remember it.</p>
-          <p>I started it for myself. I read classical books in Arabic, many of them about Islam, and kept getting stuck on 9 to 15 words a page. It can help anyone who is learning the language.</p>
+          <p class="soon-lead">An app for learning the whole Arabic language, from your first words to a full book.</p>
+          <p>It began with reading. I read classical books in Arabic, many of them about Islam, and kept getting stuck on 9 to 15 words a page. Looking up words wasn’t enough, so the app grew into the rest of the language. It can help anyone who is learning Arabic.</p>
+          <ul class="soon-parts">
+            <li><b>Vocabulary</b>Short lessons, and words come back until you know them.</li>
+            <li><b>Grammar</b>How words are built, and why their endings change.</li>
+            <li><b>Sentences</b>Build and translate your own, with feedback.</li>
+            <li><b>Reading</b>Photograph a page and tap any word for help.</li>
+          </ul>
           <p class="soon-now"><b>Where it stands</b>A first version is running behind a login. I’m still building and testing, so there is no public link yet.</p>
           <p class="soon-tech">React, TypeScript, Cloudflare Workers, Claude API</p>
         </div>
@@ -217,15 +222,15 @@
           <div class="page">
             <p class="page-hint" id="page-hint">Tap a word</p>
             <div class="ayn" lang="ar" dir="rtl" role="group" aria-labelledby="page-hint">
-              <button type="button" aria-pressed="true" data-say="al-qira’a" data-means="reading" data-root="ق ر أ" data-rootmeans="to read" data-note="It is also the name of the app.">القِرَاءَةُ</button>
-              <button type="button" aria-pressed="false" data-say="taftahu" data-means="opens" data-root="ف ت ح" data-rootmeans="to open" data-note="A key, miftah, comes from the same three letters.">تَفْتَحُ</button>
-              <button type="button" aria-pressed="false" data-say="abwaban" data-means="doors" data-root="ب و ب" data-rootmeans="door" data-note="One door is a bab. Many are abwab.">أَبْوَابًا</button>
-              <button type="button" aria-pressed="false" data-say="jadida" data-means="new" data-root="ج د د" data-rootmeans="new" data-note="In Arabic it comes after the word it describes: doors, new.">جَدِيدَةً</button>
+              <button type="button" aria-pressed="true" data-say="al-qira’atu" data-means="reading" data-root="ق ر أ" data-rootmeans="to read" data-note="What the sentence is about. That is why it ends in -u.">القِرَاءَةُ</button>
+              <button type="button" aria-pressed="false" data-say="taftahu" data-means="opens" data-root="ف ت ح" data-rootmeans="to open" data-note="The verb. The ta- at the front points back to reading.">تَفْتَحُ</button>
+              <button type="button" aria-pressed="false" data-say="abwaban" data-means="doors" data-root="ب و ب" data-rootmeans="door" data-note="The object: what gets opened. That is why it ends in -an.">أَبْوَابًا</button>
+              <button type="button" aria-pressed="false" data-say="jadidatan" data-means="new" data-root="ج د د" data-rootmeans="new" data-note="Describes the doors, so it follows them and copies the -an.">جَدِيدَةً</button>
             </div>
             <div class="gloss" id="gloss" aria-live="polite">
-              <p class="gloss-word"><b data-g="means">reading</b><span data-g="say">al-qira’a</span></p>
-              <p class="gloss-root"><span data-g="root" lang="ar" dir="rtl">ق ر أ</span><span>The root: <span data-g="rootmeans">to read</span></span></p>
-              <p data-g="note">It is also the name of the app.</p>
+              <p class="gloss-word"><b data-g="means">reading</b><span data-g="say">al-qira’atu</span></p>
+              <p class="gloss-root"><span data-g="root" lang="ar" dir="rtl">ق ر أ</span><span><b>Root</b> <span data-g="rootmeans">to read</span></span></p>
+              <p class="gloss-job"><b>In this sentence</b> <span data-g="note">What the sentence is about. That is why it ends in -u.</span></p>
             </div>
             <p class="page-full">“Reading opens new doors.”</p>
           </div>
