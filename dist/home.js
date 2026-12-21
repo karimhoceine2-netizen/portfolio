@@ -135,6 +135,14 @@
     end.textContent = yes ? "Now it checks the live site and undoes the change on errors." : "Nothing to check. It tries something else next week.";
   }));
 
+  /* ---------- al-Qira'a: tap a word, read what it means ---------- */
+  const wordButtons = $$(".ayn button"), gloss = $("#gloss");
+  wordButtons.forEach((b) => b.addEventListener("click", () => {
+    wordButtons.forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
+    $$("[data-g]", gloss).forEach((el) => { el.textContent = b.dataset[el.dataset.g]; });
+    if (!calm) gloss.animate([{ opacity: 0.2, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 220, easing: "cubic-bezier(0.23, 1, 0.32, 1)" });
+  }));
+
   /* ---------- About: words light up while you scroll ---------- */
   const scrub = $("#scrub");
   scrub.innerHTML = scrub.textContent.trim().split(/\s+/).map((w) => `<span>${w}</span>`).join(" ");

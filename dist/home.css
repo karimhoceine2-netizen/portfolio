@@ -198,6 +198,35 @@ mark.m-ask { background: var(--ink); }
 .frame img { width: 80%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 0; border-radius: 10px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4); }
 @media (hover: hover) and (pointer: fine) { .shot:hover .frame::before { transform: scale(1.12); } }
 
+/* ---------- On the way: al-Qira'a, in the green and paper of its own icon ---------- */
+@font-face { font-family: "Scheherazade New"; src: url(assets/fonts/scheherazade-new-arabic-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
+.soon { padding: 0 var(--pad) clamp(96px, 12vw, 180px); }
+.soon-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 88px); align-items: center; padding: clamp(24px, 4vw, 64px); border-radius: 32px; background: #1f4d3a; color: #f6f1e7; }
+.soon-copy { display: grid; gap: 14px; justify-items: start; color: #d3ddd2; }
+.soon-copy p { max-width: 50ch; }
+.soon-copy .soon-state { display: inline-flex; align-items: center; min-height: 32px; padding: 0 14px; border-radius: 999px; background: #f6f1e7; color: #1f4d3a; font-size: 15px; font-weight: 600; }
+.soon h2 { margin: 8px 0 6px; font-size: clamp(44px, 6vw, 96px); font-weight: 700; font-stretch: 108%; line-height: 0.94; letter-spacing: -0.05em; color: #f6f1e7; }
+.soon-copy .soon-lead { font-size: clamp(20px, 1.8vw, 27px); font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; color: #f6f1e7; text-wrap: balance; }
+.soon-now { margin-top: 10px; }
+.soon-now b { display: block; color: #f6f1e7; font-weight: 600; }
+.soon-tech { font-size: 15px; }
+.page { container-type: inline-size; padding: clamp(20px, 2.6vw, 40px); border-radius: 22px; background: #f6f1e7; color: #17231c; box-shadow: 0 30px 70px rgba(0, 0, 0, 0.28); }
+.page-hint { font-size: 15px; font-weight: 600; color: #4d5c51; }
+.ayn { display: flex; flex-wrap: wrap; gap: 4px 2px; margin: 10px -10px 0; font: 400 clamp(30px, 10.2cqw, 62px)/1.75 "Scheherazade New", "Geeza Pro", "Noto Naskh Arabic", serif; }
+.ayn button { min-height: 44px; padding: 0 0.2em; border: 0; border-radius: 14px; background: none; font: inherit; color: inherit; transition: background-color 180ms ease, color 180ms ease, transform 160ms var(--out); }
+.ayn button:active { transform: scale(0.97); }
+.ayn button[aria-pressed="true"] { background: #1f4d3a; color: #f6f1e7; }
+@media (hover: hover) and (pointer: fine) { .ayn button[aria-pressed="false"]:hover { background: #e4ddcc; } }
+.gloss { min-height: 158px; margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(23, 35, 28, 0.16); }
+.gloss p { margin-top: 8px; color: #3f4d44; }
+.gloss .gloss-word { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; margin-top: 0; }
+.gloss-word b { font-size: clamp(28px, 2.6vw, 40px); font-weight: 700; letter-spacing: -0.035em; line-height: 1.1; color: #17231c; }
+.gloss-root { display: flex; align-items: center; gap: 12px; }
+.gloss-root [lang="ar"] { font: 400 26px/1.4 "Scheherazade New", "Geeza Pro", serif; color: #1f4d3a; }
+.page-full { margin-top: 14px; font-weight: 600; }
+.soon-cap { margin-top: 16px; font-size: 14px; color: #d3ddd2; }
+.soon :focus-visible { outline-color: #1f4d3a; }
+
 /* ---------- About ---------- */
 .about { padding: 0 var(--pad) clamp(96px, 12vw, 180px); }
 .scrub { font-size: clamp(29px, 4.5vw, 72px); font-weight: 600; line-height: 1.06; letter-spacing: -0.04em; max-width: 22em; }
@@ -259,7 +288,7 @@ footer { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wr
 @media (max-width: 999px) {
   .hand-list a { grid-template-columns: 1fr; gap: 10px; }
   .hand-list i { justify-self: start; text-align: left; }
-  .about-grid { grid-template-columns: 1fr; }
+  .about-grid, .soon-panel { grid-template-columns: minmax(0, 1fr); }
   .stage-note { width: min(46vw, 460px); }
 }
 @media (max-width: 760px) {
@@ -289,6 +318,9 @@ footer { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wr
   .grid-2, .grid-3, .facts { grid-template-columns: 1fr; }
   .path li { grid-template-columns: 1fr; gap: 2px; }
   .contact { border-radius: 24px 24px 0 0; }
+  .soon-panel { border-radius: 24px; padding: 28px 18px 24px; }
+  .soon-try { margin: 0 -6px; }
+  .gloss { min-height: 182px; }
   .dock-state { display: none; }
   .dock-name { margin-right: 14px; }
 }

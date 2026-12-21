@@ -1,6 +1,6 @@
 # Karim Hoceine — portfolio
 
-My portfolio site. The hero is a playable crash test: eight computers pay out 1,000 refunds, you switch one off, and you see whether anyone gets paid twice. After that come four systems with the numbers behind them, client work and my own products.
+My portfolio site. The hero is a playable crash test: eight computers pay out 1,000 refunds, you switch one off, and you see whether anyone gets paid twice. After that come four systems with the numbers behind them, client work, my own products and al-Qira’a, the reading app I am building now.
 
 Every number on the page comes from a linked repository:
 - 73/74, 10/11 and 0.76 vs 0.73: [rag-nl-overheid](https://github.com/karimhoceine2-netizen/rag-nl-overheid) `evals/results/` (question set v2)
@@ -29,7 +29,7 @@ Framework preset **Other**, no build command, output directory **dist** (already
 - `dist/<case>/index.html`: one page per project, styled by `styles.css` and `theme.css`, with `case.js`
 - `dist/assets/`: favicon, link-preview image, CV, fonts and screenshots
 
-Fonts: Archivo and Geist Mono, self-hosted in `dist/assets/fonts/` (SIL Open Font License, see the license files there). The site makes no third-party requests.
+Fonts: Archivo, Scheherazade New and Geist Mono, self-hosted in `dist/assets/fonts/` (SIL Open Font License, see the license files there). The site makes no third-party requests.
 
 CV: `dist/assets/CV_Karim_Hoceine_EN.pdf` and `CV_Karim_Hoceine_NL.pdf` (without phone number).
 
