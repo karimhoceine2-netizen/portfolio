@@ -92,6 +92,7 @@
       <ul class="hand-list">
         <li><a href="rewind/"><b>A backend that can’t afford mistakes</b><span>1,000 refunds, 240 forced crashes, nobody paid twice.</span><i>Rewind</i></a></li>
         <li><a href="dutch-government-rag/"><b>The question “is our AI actually right?”</b><span>The right page in the top 5 for 73 of 74 questions, and I checked 11 of the AI grader’s verdicts by hand.</span><i>Dutch government RAG</i></a></li>
+        <li><a href="second-guess/"><b>A model to train, and a straight answer on whether it helped</b><span>Three versions trained, two rejected, one final exam on 128 unseen bugs.</span><i>Second Guess</i></a></li>
         <li><a href="multiple-leadflow/"><b>A process to automate, with a person in charge</b><span>218 automated tests. 0 emails sent without someone reading them first.</span><i>Multiple Leadflow</i></a></li>
         <li><a href="#clients"><b>Something a client will really use</b><span>Three live websites and a custom app for organisations in the Netherlands.</span><i>Client work</i></a></li>
       </ul>
@@ -101,7 +102,7 @@
     <section class="work" id="work" aria-labelledby="work-title">
       <div class="work-pin">
         <div class="work-head">
-          <h2 id="work-title">Four systems, built to hold up</h2>
+          <h2 id="work-title">Five systems, put to the test</h2>
           <div class="work-bar" aria-hidden="true"><i id="work-bar"></i></div>
         </div>
         <div class="track" id="track">
@@ -135,6 +136,30 @@
               <div class="dots" id="dots-b" role="img" aria-label="38 questions without an answer: 35 correctly refused, 3 not"></div>
               <p class="dots-l"><b>35 of 38</b> said “I don’t know” when it should</p>
               <p class="cap">One dot is one test question.</p>
+            </div>
+          </article>
+
+          <article class="panel p-guess" aria-labelledby="t-guess">
+            <div class="panel-text">
+              <p class="kind">Model training and evaluation</p>
+              <h3 id="t-guess">Second Guess</h3>
+              <p class="lede">A small AI fixes a bug and the test turns green. About one in five of those fixes was still wrong.</p>
+              <p>So the AI practised on its own good fixes, and a meter tries to say when not to trust it. Two of three new versions were rejected. A final exam on 128 unseen bugs could not prove the gain, and that result is public too.</p>
+              <p class="tech">Python, PyTorch, LoRA, Qwen3.5-2B</p>
+              <div class="links"><a class="pill pill-ink" href="second-guess/">Read the case</a><a class="tlink" href="https://github.com/karimhoceine2-netizen/second-guess">See the code</a></div>
+            </div>
+            <div class="panel-vis vis-guess">
+              <div class="guess-card">
+                <p class="guess-goal">Find the smallest sum of numbers that sit next to each other.</p>
+                <pre tabindex="0" aria-label="The fix by the AI"><code>def minSubArraySum(nums):
+    min_sum = min(nums)
+    return min_sum if nums else 0</code></pre>
+                <p class="guess-test">[2, 3, 4, 1, 2, 4] gives 1. <b>Test passed.</b></p>
+                <p class="guess-say" id="guess-say" aria-live="polite">Is this fix right?</p>
+                <div class="guess-btns" id="guess-btns"><button type="button" class="pill pill-ink" data-guess="right">It is right</button><button type="button" class="pill pill-ink" data-guess="wrong">It is wrong</button></div>
+                <a class="pill pill-ink guess-more" id="guess-more" href="second-guess/#play" hidden>Try all 20 fixes</a>
+              </div>
+              <p class="cap">A real fix by the AI.</p>
             </div>
           </article>
 

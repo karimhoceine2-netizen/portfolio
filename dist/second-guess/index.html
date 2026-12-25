@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Second Guess — case study by Karim Hoceine</title>
+  <meta name="description" content="A small AI fixes a bug and the test turns green. Is it really fixed? Play the guessing game, and see what a final exam on 128 unseen bugs could and could not prove.">
+  <meta name="theme-color" content="#E9EBEF">
+  <link rel="canonical" href="https://portfolio-navy-nine-2twekudjjz.vercel.app/second-guess/">
+  <!-- Social preview (LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Second Guess — Karim Hoceine">
+  <meta property="og:description" content="A small AI fixes a bug and the test turns green. Is it really fixed? Play the game and see what the final exam could prove.">
+  <meta property="og:image" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/assets/og/second-guess-v3.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/second-guess/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../theme.css"><link rel="stylesheet" href="game.css">
+</head>
+<body class="case-page">
+  <a class="skip" href="#case">Skip to the case</a>
+
+  <header class="nav" id="nav">
+    <a class="nav-name" href="../" aria-label="Karim Hoceine, home"><span class="roll" data-text="Karim Hoceine">Karim Hoceine</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="../#work"><span class="roll" data-text="Work">Work</span></a>
+      <a href="../#clients"><span class="roll" data-text="Clients">Clients</span></a>
+      <a href="../#about"><span class="roll" data-text="About">About</span></a>
+      <a href="../#contact"><span class="roll" data-text="Contact">Contact</span></a>
+    </nav>
+    <div class="nav-meta"><p class="nav-status"><span class="dot" aria-hidden="true"></span><span>Available · AMS <time id="clock">--:--</time></span></p><a class="nav-cv" href="../assets/CV_Karim_Hoceine_EN.pdf" download>CV <span aria-hidden="true">↓</span></a></div>
+  </header>
+
+  <main id="case">
+    <section class="case-hero" aria-labelledby="case-title">
+      <a class="case-back" href="../#work"><span aria-hidden="true">←</span> All work</a>
+      <p class="label">Case <span>· 03</span></p>
+      <h1 class="case-title" id="case-title" data-split="rise">Second Guess</h1>
+      <div class="case-intro">
+        <p class="case-lede" data-reveal>A small AI fixes a bug and the test turns green. Is it really fixed?</p>
+        <dl class="case-meta" data-reveal><div><dt>Role</dt><dd>Idea and direction, built with AI coding tools</dd></div><div><dt>Period</dt><dd>December 2026</dd></div><div><dt>Type</dt><dd>Portfolio project, open on GitHub</dd></div><div><dt>Status</dt><dd>Finished. The final exam did not prove that it works, and that result is public too.</dd></div></dl>
+      </div>
+      <div class="case-actions"><a class="btn btn-ink" href="#play"><span>Play the game</span></a><a class="btn" href="https://github.com/karimhoceine2-netizen/second-guess"><span>Read the code ↗</span></a></div>
+      <div class="case-panel" data-reveal>
+        <div class="cp-head"><span>The final exam · 128 new bugs, opened once</span><span class="cp-live"><span class="dot" aria-hidden="true"></span>anyone can check it</span></div>
+        <div class="term"><p class="term-bar"><i></i><i></i><i></i><span>second-guess — recheck.py</span></p>
+          <ol class="term-lines">
+            <li class="on"><span class="t-dim">$</span> python3 recheck.py</li>
+            <li class="on">Exam: 128 bugs from 75 exercises, 0 of them used before</li>
+            <li class="on">55.3% -&gt; 59.4% gain +4.1% (-0.5% to +8.7%) <span class="t-volt">not proven</span></li>
+            <li class="on">fewer wrong fixes with the meter: +3.4% (-2.7% to +10.3%) <span class="t-volt">not proven</span></li>
+          </ol></div>
+        <div class="versus"><p class="versus-cap">Better numbers, but luck could still explain them</p>
+          <table><thead><tr><th scope="col"><span class="sr">Measure</span></th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+          <tbody><tr><th scope="row">Bugs truly fixed, after practice</th><td>55%</td><td class="good">59%</td></tr>
+          <tr><th scope="row">Wrong fixes let through, with the meter</th><td>14%</td><td class="good">11%</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="case-sec" aria-labelledby="h-1">
+      <div class="case-side"><p class="case-num">01</p><h2 id="h-1">The problem</h2></div>
+      <div class="case-body">
+        <p class="case-big">More and more code is repaired by AI. Often a passing test is the only check.</p><p>But a test only tries a few cases. A calculator that always answers “4” passes the test 2 + 2. In my measurements about one in five fixes with a green test was still wrong.</p>
+      </div>
+    </section>
+    <section class="game-sec" id="play" aria-labelledby="game-title">
+      <div class="game" id="game">
+        <div class="game-top"><h2 id="game-title" aria-live="polite">The test is green. Is the fix right?</h2><p id="g-score">20 real attempts</p></div>
+        <div class="game-grid">
+          <div class="game-task">
+            <p class="g-label">What the code should do</p><p class="g-goal" id="g-goal">This game needs JavaScript.</p>
+            <p class="g-label">The one test the AI could see, now passing</p><code class="g-code" id="g-test"></code>
+          </div>
+          <div class="game-fix">
+            <div class="sheet"><pre tabindex="0" aria-label="The fix by the AI"><code id="g-fix"></code></pre><p class="sheet-key"><i aria-hidden="true"></i>Lines the AI changed</p></div>
+            <div class="game-btns" id="g-ask"><button type="button" id="g-yes">It is right</button><button type="button" id="g-no">It is still wrong</button></div>
+            <div class="game-out" id="g-out" hidden>
+              <div id="g-broken"><p class="g-label">It breaks on this input</p><code class="g-code" id="g-input"></code><p class="g-label">The answer should be</p><code class="g-code" id="g-expected"></code></div>
+              <p id="g-tests"></p>
+              <p class="g-meter"><b id="g-chance"></b><span id="g-verdict"></span></p>
+              <div class="game-btns"><button type="button" id="g-next">Next fix</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="case-cap">Every fix is a recorded attempt by Qwen3.5-2B, a small open model. In this game half of them are wrong. In the full measurement it was about one in five. Exercises come from HumanEval+ and MBPP+ (EvalPlus, Apache 2.0).</p>
+    </section>
+    <section class="case-sec" aria-labelledby="h-2">
+      <div class="case-side"><p class="case-num">02</p><h2 id="h-2">How it works</h2></div>
+      <div class="case-body">
+        <ol class="case-steps" style="--n:5"><li data-reveal><span class="s-when">683 bugs</span><b>Fix</b><span>A small AI sees broken code, a description and one failing test. Many other tests stay hidden from it.</span></li><li data-reveal><span class="s-when">After each fix</span><b>Doubt</b><span>A meter estimates the chance that a green fix is truly right, so a person only checks the doubtful ones.</span></li><li data-reveal><span class="s-when">Three rounds</span><b>Practise</b><span>Fixes that pass every hidden test become lessons for the next version of the AI.</span></li><li data-reveal><span class="s-when">After each round</span><b>Pass the gate</b><span>A new version only stays when it is demonstrably better on 98 bugs it never practised on.</span></li><li class="s-owner" data-reveal><span class="s-when">Once</span><b>Final exam</b><span>128 bugs nobody touched before, with the rules written down in advance.</span></li></ol>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-3">
+      <div class="case-side"><p class="case-num">03</p><h2 id="h-3">Three tries, two rejected</h2></div>
+      <div class="case-body">
+        <p class="case-big">Practice helped once. After that, more of the same lessons did not.</p>
+        <table class="rounds"><caption class="sr">Share of attempts that were truly right on the 98 gate bugs</caption>
+          <thead><tr><th scope="col">Version</th><th scope="col">Truly right</th><th scope="col">Decision</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Before practice</th><td><span class="r-bar" style="--v:46.2"></span>46.2%</td><td>Start</td></tr>
+            <tr class="kept"><th scope="row">Round 1</th><td><span class="r-bar" style="--v:51.5"></span>51.5%</td><td>Kept</td></tr>
+            <tr><th scope="row">Round 2</th><td><span class="r-bar" style="--v:51.3"></span>51.3%</td><td>Rejected</td></tr>
+            <tr><th scope="row">Round 3</th><td><span class="r-bar" style="--v:51.3"></span>51.3%</td><td>Rejected</td></tr>
+          </tbody></table>
+        <p>The limit of three was agreed before the first round. Otherwise you can keep trying until a version gets lucky.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-4">
+      <div class="case-side"><p class="case-num">04</p><h2 id="h-4">What the exam said</h2></div>
+      <div class="case-body">
+        <p class="case-big">On new bugs the gain was smaller, and no longer certain.</p><p>The AI went from 55.3% to 59.4% right. The margin runs from 0.5 points worse to 8.7 points better, so luck is still a possible explanation. For the meter the same holds: fewer wrong fixes slipped through, but not enough to be sure.</p><ul class="case-nums" style="--n:4"><li data-reveal><b>+4.1</b><span>points more right fixes, not proven</span></li><li data-reveal><b>+3.4</b><span>points fewer wrong fixes let through when a person checks one in five, not proven</span></li><li data-reveal><b>2,048</b><span>exam attempts judged twice, not one verdict changed</span></li><li data-reveal><b>€0</b><span>spent: everything ran on one laptop</span></li></ul><p class="case-note">The same training, repeated twice from the start, gained 1.6 and 3.9 points. Also not proven. All recorded attempts are in the repository, with a script that recomputes the results in a few seconds.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-5">
+      <div class="case-side"><p class="case-num">05</p><h2 id="h-5">Lessons</h2></div>
+      <div class="case-body">
+        <ul class="case-rules"><li data-reveal>A green test is a start, not an answer. Keep tests the AI has never seen.</li><li data-reveal>Fix the rules before you see the result. Changing them afterwards makes any number look good.</li><li data-reveal>Reading the numbers inside the model added nothing I could prove. Simple signals, such as how sure it was of each word, did about as well.</li><li data-reveal>128 bugs are too few to prove a gain of a few points. A real but small effect would look just like this.</li><li data-reveal>The bugs are small and made on purpose, in short Python functions. This says little about large codebases.</li></ul>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-6">
+      <div class="case-side"><p class="case-num">06</p><h2 id="h-6">Tech and my role</h2></div>
+      <div class="case-body">
+        <p class="case-big">I chose the question, set the limits and decided when the exam could open. AI coding tools wrote the code.</p><dl class="case-tech"><div data-reveal><dt>Model</dt><dd>Qwen3.5-2B on an Apple M1 laptop with PyTorch. Training with a LoRA adapter written from scratch.</dd></div><div data-reveal><dt>Doubt meter</dt><dd>Logistic regression on hidden states and simple signals, trained and calibrated on separate groups of bugs.</dd></div><div data-reveal><dt>Measuring</dt><dd>Five groups of exercises that never overlap, a bootstrap over exercises, and a separate script that recomputes the results.</dd></div><div data-reveal><dt>Safety</dt><dd>Code from the AI runs in a macOS sandbox without network or access to personal files.</dd></div></dl><ul class="tags case-tags" aria-label="Skills this shows"><li>LLM evaluation</li><li>Fine-tuning (LoRA)</li><li>PyTorch</li><li>Experiment design</li><li>Honest reporting</li></ul>
+      </div>
+    </section>
+
+    <nav class="case-next" aria-label="More">
+      <a href="../multiple-leadflow/"><span class="label">Next case</span><b>Multiple Leadflow Generator <span aria-hidden="true">→</span></b></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-row">
+      <p>© 2026 Karim Hoceine</p>
+      <p>No cookies, no tracking.</p>
+      <p><a href="https://github.com/karimhoceine2-netizen/portfolio">Source ↗</a></p>
+    </div>
+    <p class="footer-name" aria-hidden="true">Karim Hoceine</p>
+  </footer>
+
+  <script src="../case.js" defer></script>
+  <script src="rounds.js" defer></script>
+  <script src="game.js" defer></script>
+</body>
+</html>

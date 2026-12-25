@@ -126,6 +126,14 @@
   const dots = (el, total, wrong) => { for (let i = 0; i < total; i++) { const d = document.createElement("i"); d.style.setProperty("--n", i); if (wrong.includes(i)) d.className = "no"; el.append(d); } };
   dots($("#dots-a"), 74, [73]); dots($("#dots-b"), 38, [35, 36, 37]);
 
+  /* ---------- Second Guess: one real fix, guess if it is right ---------- */
+  $$("[data-guess]").forEach((b) => b.addEventListener("click", () => {
+    const head = document.createElement("b");
+    head.textContent = b.dataset.guess === "wrong" ? "Good catch. It is wrong." : "Green test, wrong fix.";
+    $("#guess-say").replaceChildren(head, "[-3, -4] should give -7, but this gives -4. It fails 690 of 1,011 hidden tests.");
+    $("#guess-btns").hidden = true; $("#guess-more").hidden = false; $("#guess-more").focus({ preventScroll: true });
+  }));
+
   /* ---------- SEO agent: the visitor plays the owner ---------- */
   const week = $$("#week li"), msg = $("#week-msg"), end = $("#week-end");
   $$("[data-week]").forEach((b) => b.addEventListener("click", () => {
