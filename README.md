@@ -5,7 +5,7 @@ My portfolio site. The hero is a playable crash test: eight computers pay out 1,
 Every number on the page comes from a linked repository:
 - 73/74, 10/11 and 0.76 vs 0.73: [rag-nl-overheid](https://github.com/karimhoceine2-netizen/rag-nl-overheid) `evals/results/` (question set v2)
 - 35/38 and 72/74: the same evaluation
-- 55% to 59%, 14% to 11% and 690 of 1,011: [second-guess](https://github.com/karimhoceine2-netizen/second-guess) `results/` and `site/rounds.js`
+- 28% to 5%, 67 of 74, 250 of 1,337, 55% to 59%, 14% to 11% and 690 of 1,011: [second-guess](https://github.com/karimhoceine2-netizen/second-guess) `results/` and `site/rounds.js`
 - 0 vs 41: [rewind](https://github.com/karimhoceine2-netizen/rewind) `docs/RESULTS.md`
 
 No framework, no build step, no analytics, no cookies, no contact form. The LeadFlow and Dossier Compleet screenshots use demo data.

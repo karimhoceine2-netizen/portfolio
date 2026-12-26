@@ -92,7 +92,7 @@
       <ul class="hand-list">
         <li><a href="rewind/"><b>A backend that can’t afford mistakes</b><span>1,000 refunds, 240 forced crashes, nobody paid twice.</span><i>Rewind</i></a></li>
         <li><a href="dutch-government-rag/"><b>The question “is our AI actually right?”</b><span>The right page in the top 5 for 73 of 74 questions, and I checked 11 of the AI grader’s verdicts by hand.</span><i>Dutch government RAG</i></a></li>
-        <li><a href="second-guess/"><b>A model to train, and a straight answer on whether it helped</b><span>Three versions trained, two rejected, one final exam on 128 unseen bugs.</span><i>Second Guess</i></a></li>
+        <li><a href="second-guess/"><b>A model to train, and a straight answer on whether it helped</b><span>Three versions trained, two rejected. Then a second idea that cut wrong fixes from 28% to 5%.</span><i>Second Guess</i></a></li>
         <li><a href="multiple-leadflow/"><b>A process to automate, with a person in charge</b><span>218 automated tests. 0 emails sent without someone reading them first.</span><i>Multiple Leadflow</i></a></li>
         <li><a href="#clients"><b>Something a client will really use</b><span>Three live websites and a custom app for organisations in the Netherlands.</span><i>Client work</i></a></li>
       </ul>
@@ -144,7 +144,7 @@
               <p class="kind">Model training and evaluation</p>
               <h3 id="t-guess">Second Guess</h3>
               <p class="lede">A small AI fixes a bug and the test turns green. About one in five of those fixes was still wrong.</p>
-              <p>So the AI practised on its own good fixes, and a meter tries to say when not to trust it. Two of three new versions were rejected. A final exam on 128 unseen bugs could not prove the gain, and that result is public too.</p>
+              <p>A test only tries a few examples. So here the fixes check each other, and a person gets one short question when they disagree. On 300 new bugs, 5% of the approved fixes were wrong instead of 28%. A person still reads almost half.</p>
               <p class="tech">Python, PyTorch, LoRA, Qwen3.5-2B</p>
               <div class="links"><a class="pill pill-ink" href="second-guess/">Read the case</a><a class="tlink" href="https://github.com/karimhoceine2-netizen/second-guess">See the code</a></div>
             </div>

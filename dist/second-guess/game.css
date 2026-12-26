@@ -48,6 +48,23 @@
   .r-bar { width: calc(var(--v) * 1%); height: 14px; margin-right: 8px; vertical-align: -2px; }
 }
 
+/* The year in the example: every day of 2027, judged by the repaired code. */
+.year { margin: 40px 0 0; padding: clamp(18px, 2.6vw, 34px); border-radius: var(--r-inner); background: var(--ink); color: var(--ash); }
+.year-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px clamp(14px, 2vw, 28px); }
+.year-grid b { display: block; margin-bottom: 8px; font: 500 14px/1 var(--sans); color: var(--bone); }
+.year-grid span { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.year i { display: grid; place-items: center; aspect-ratio: 1; border-radius: 4px; background: var(--ink-3); font: 500 10px/1 var(--sans); font-variant-numeric: tabular-nums; }
+.year i.bad { background: #ff4b26; color: var(--ink); }
+.year i.seen { background: var(--volt); color: var(--ink); }
+.year figcaption { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 24px; font-size: 14px; line-height: 1.4; }
+.year figcaption span { display: flex; align-items: center; gap: 10px; }
+.year figcaption i { flex: none; width: 14px; }
+.case-nums a { color: var(--bone); text-underline-offset: 3px; }
+.case-body > .case-h3 { margin: 56px 0 16px; font: 500 clamp(22px, 2.2vw, 30px)/1.2 var(--sans); letter-spacing: -0.02em; }
+@media (max-width: 760px) { .year-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .case-nums li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .year-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 18px; } }
+
 /* The rising title clips each word; give the round last letter its full width. */
 .case-title .w { padding-right: 0.06em; margin-right: -0.06em; }
 @media (max-width: 1080px) { .case-panel .versus th:not([scope="row"]):not(:first-child), .case-panel .versus td { padding-left: 16px; } }

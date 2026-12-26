@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Second Guess — case study by Karim Hoceine</title>
-  <meta name="description" content="A small AI fixes a bug and the test turns green. Is it really fixed? Play the guessing game, and see what a final exam on 128 unseen bugs could and could not prove.">
+  <meta name="description" content="A small AI fixes a bug and the test turns green. Is it really fixed? Play the guessing game, and see how letting fixes check each other cut the wrong ones from 28% to 5%.">
   <meta name="theme-color" content="#E9EBEF">
   <link rel="canonical" href="https://portfolio-navy-nine-2twekudjjz.vercel.app/second-guess/">
   <!-- Social preview (LinkedIn, WhatsApp) -->
   <meta property="og:type" content="article">
   <meta property="og:title" content="Second Guess — Karim Hoceine">
-  <meta property="og:description" content="A small AI fixes a bug and the test turns green. Is it really fixed? Play the game and see what the final exam could prove.">
+  <meta property="og:description" content="A small AI fixes a bug and the test turns green. Is it really fixed? Play the game and see what two honest exams could prove.">
   <meta property="og:image" content="https://portfolio-navy-nine-2twekudjjz.vercel.app/assets/og/second-guess-v3.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -41,29 +41,46 @@
       <h1 class="case-title" id="case-title" data-split="rise">Second Guess</h1>
       <div class="case-intro">
         <p class="case-lede" data-reveal>A small AI fixes a bug and the test turns green. Is it really fixed?</p>
-        <dl class="case-meta" data-reveal><div><dt>Role</dt><dd>Idea and direction, built with AI coding tools</dd></div><div><dt>Period</dt><dd>December 2026</dd></div><div><dt>Type</dt><dd>Portfolio project, open on GitHub</dd></div><div><dt>Status</dt><dd>Finished. The final exam did not prove that it works, and that result is public too.</dd></div></dl>
+        <dl class="case-meta" data-reveal><div><dt>Role</dt><dd>Idea and direction, built with AI coding tools</dd></div><div><dt>Period</dt><dd>December 2026</dd></div><div><dt>Type</dt><dd>Portfolio project, open on GitHub</dd></div><div><dt>Status</dt><dd>Finished. The fixes that check each other passed a new exam.</dd></div></dl>
       </div>
       <div class="case-actions"><a class="btn btn-ink" href="#play"><span>Play the game</span></a><a class="btn" href="https://github.com/karimhoceine2-netizen/second-guess"><span>Read the code ↗</span></a></div>
       <div class="case-panel" data-reveal>
-        <div class="cp-head"><span>The final exam · 128 new bugs, opened once</span><span class="cp-live"><span class="dot" aria-hidden="true"></span>anyone can check it</span></div>
+        <div class="cp-head"><span>The second exam · 300 new bugs, opened once</span><span class="cp-live"><span class="dot" aria-hidden="true"></span>anyone can check it</span></div>
         <div class="term"><p class="term-bar"><i></i><i></i><i></i><span>second-guess — recheck.py</span></p>
           <ol class="term-lines">
             <li class="on"><span class="t-dim">$</span> python3 recheck.py</li>
-            <li class="on">Exam: 128 bugs from 75 exercises, 0 of them used before</li>
-            <li class="on">55.3% -&gt; 59.4% gain +4.1% (-0.5% to +8.7%) <span class="t-volt">not proven</span></li>
-            <li class="on">fewer wrong fixes with the meter: +3.4% (-2.7% to +10.3%) <span class="t-volt">not proven</span></li>
+            <li class="on">first green fix 74 of 266 wrong (27.8%)</li>
+            <li class="on">approved fixes 7 of 144 wrong (4.9%)</li>
+            <li class="on">fewer wrong fixes 23.0% (17.0% to 29.2%) <span class="t-volt">proven</span></li>
           </ol></div>
-        <div class="versus"><p class="versus-cap">Better numbers, but luck could still explain them</p>
+        <div class="versus"><p class="versus-cap">Far fewer wrong fixes, at a price</p>
           <table><thead><tr><th scope="col"><span class="sr">Measure</span></th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
-          <tbody><tr><th scope="row">Bugs truly fixed, after practice</th><td>55%</td><td class="good">59%</td></tr>
-          <tr><th scope="row">Wrong fixes let through, with the meter</th><td>14%</td><td class="good">11%</td></tr></tbody></table></div>
+          <tbody><tr><th scope="row">Approved fixes that are wrong</th><td>28%</td><td class="good">5%</td></tr>
+          <tr><th scope="row">Bugs where a person still reads the code</th><td>0%</td><td>46%</td></tr></tbody></table></div>
       </div>
     </section>
 
     <section class="case-sec" aria-labelledby="h-1">
-      <div class="case-side"><p class="case-num">01</p><h2 id="h-1">The problem</h2></div>
+      <div class="case-side"><p class="case-num">01</p><h2 id="h-1">A real example</h2></div>
       <div class="case-body">
-        <p class="case-big">More and more code is repaired by AI. Often a passing test is the only check.</p><p>But a test only tries a few cases. A calculator that always answers “4” passes the test 2 + 2. In my measurements about one in five fixes with a green test was still wrong.</p>
+        <p class="case-big">An AI had to repair code that checks whether a date exists. The test turned green.</p><p>The repaired code says that 31 February is a real date. And all of January is gone. The test missed it, because it tried only one date: 11 March.</p>
+        <figure class="year" data-reveal><div class="year-grid" role="img" aria-label="Calendar of 2027. The repaired code is wrong on 43 days: all 31 days of January, the last day or days of five other months, and six dates that do not exist, such as 31 February."><div><b>Jan</b><span><i class="bad" style="grid-column:5">1</i><i class="bad">2</i><i class="bad">3</i><i class="bad">4</i><i class="bad">5</i><i class="bad">6</i><i class="bad">7</i><i class="bad">8</i><i class="bad">9</i><i class="bad">10</i><i class="bad">11</i><i class="bad">12</i><i class="bad">13</i><i class="bad">14</i><i class="bad">15</i><i class="bad">16</i><i class="bad">17</i><i class="bad">18</i><i class="bad">19</i><i class="bad">20</i><i class="bad">21</i><i class="bad">22</i><i class="bad">23</i><i class="bad">24</i><i class="bad">25</i><i class="bad">26</i><i class="bad">27</i><i class="bad">28</i><i class="bad">29</i><i class="bad">30</i><i class="bad">31</i></span></div><div><b>Feb</b><span><i style="grid-column:1">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i class="bad">30</i><i class="bad">31</i></span></div><div><b>Mar</b><span><i style="grid-column:1">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i class="seen">11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i class="bad">30</i><i class="bad">31</i></span></div><div><b>Apr</b><span><i style="grid-column:4">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i class="bad">31</i></span></div><div><b>May</b><span><i style="grid-column:6">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i class="bad">31</i></span></div><div><b>Jun</b><span><i style="grid-column:2">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i class="bad">31</i></span></div><div><b>Jul</b><span><i style="grid-column:4">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i class="bad">31</i></span></div><div><b>Aug</b><span><i style="grid-column:7">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i>31</i></span></div><div><b>Sep</b><span><i style="grid-column:3">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i class="bad">31</i></span></div><div><b>Oct</b><span><i style="grid-column:5">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i class="bad">31</i></span></div><div><b>Nov</b><span><i style="grid-column:1">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i class="bad">31</i></span></div><div><b>Dec</b><span><i style="grid-column:3">1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i><i>26</i><i>27</i><i>28</i><i>29</i><i>30</i><i class="bad">31</i></span></div></div>
+        <figcaption><span><i class="bad"></i>43 days where the repaired code is wrong</span><span><i class="seen"></i>The one day the test tried</span></figcaption></figure>
+        <p class="case-note">This is a real attempt from the project, run on every day of 2027. The test used 11 March 2000.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-2">
+      <div class="case-side"><p class="case-num">02</p><h2 id="h-2">The problem</h2></div>
+      <div class="case-body">
+        <p class="case-big">A test tries code on a few examples. You do not see what goes wrong outside them.</p><p>You only see a green check. That was already true for code written by people. Now AI writes and repairs more and more code, and a green test is often the reason to accept it.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-3">
+      <div class="case-side"><p class="case-num">03</p><h2 id="h-3">How big is it?</h2></div>
+      <div class="case-body">
+        <p class="case-big">Two studies by others, and my own measurement, point the same way.</p>
+        <ul class="case-nums" style="--n:3"><li data-reveal><b>73%</b><span>of surveyed developers use AI coding assistants or agents every day (<a href="https://survey.stackoverflow.co/2026/ai">Stack Overflow, 2026</a>)</span></li><li data-reveal><b>About half</b><span>of the AI changes that passed the tests would not be let in by the people who maintain the project (<a href="https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/">METR, 2026</a>)</span></li><li data-reveal><b>250 of 1,337</b><span>fixes with a green test were still wrong in my own measurement, almost one in five</span></li></ul>
+        <p class="case-note">These numbers measure different things. METR also counted messy code, in three projects. <a href="https://arxiv.org/abs/2503.15223">Another study</a> counted only patches that were really wrong and found 7.8% on average. I used a small AI model and short functions.</p>
       </div>
     </section>
     <section class="game-sec" id="play" aria-labelledby="game-title">
@@ -88,16 +105,27 @@
       </div>
       <p class="case-cap">Every fix is a recorded attempt by Qwen3.5-2B, a small open model. In this game half of them are wrong. In the full measurement it was about one in five. Exercises come from HumanEval+ and MBPP+ (EvalPlus, Apache 2.0).</p>
     </section>
-    <section class="case-sec" aria-labelledby="h-2">
-      <div class="case-side"><p class="case-num">02</p><h2 id="h-2">How it works</h2></div>
+    <section class="case-sec" aria-labelledby="h-7">
+      <div class="case-side"><p class="case-num">04</p><h2 id="h-7">My solution</h2></div>
       <div class="case-body">
-        <ol class="case-steps" style="--n:5"><li data-reveal><span class="s-when">683 bugs</span><b>Fix</b><span>A small AI sees broken code, a description and one failing test. Many other tests stay hidden from it.</span></li><li data-reveal><span class="s-when">After each fix</span><b>Doubt</b><span>A meter estimates the chance that a green fix is truly right, so a person only checks the doubtful ones.</span></li><li data-reveal><span class="s-when">Three rounds</span><b>Practise</b><span>Fixes that pass every hidden test become lessons for the next version of the AI.</span></li><li data-reveal><span class="s-when">After each round</span><b>Pass the gate</b><span>A new version only stays when it is demonstrably better on 98 bugs it never practised on.</span></li><li class="s-owner" data-reveal><span class="s-when">Once</span><b>Final exam</b><span>128 bugs nobody touched before, with the rules written down in advance.</span></li></ol>
+        <p class="case-big">Let the fixes check each other. When two of them disagree, at least one is wrong.</p>
+        <ol class="case-steps" style="--n:4"><li data-reveal><span class="s-when">Per bug</span><b>Fix it eight times</b><span>Every fix that passes the one visible test goes on.</span></li><li data-reveal><span class="s-when">Up to 240 new inputs</span><b>Compare</b><span>All fixes run on inputs made up from that one test. At least three that agree everywhere are approved.</span></li><li class="s-owner" data-reveal><span class="s-when">They disagree</span><b>One short question</b><span>A person answers one question, such as “is 11 January 2000 a real date?”. Fixes with another answer drop out.</span></li><li data-reveal><span class="s-when">Still in doubt</span><b>Read the code</b><span>Only then does a person have to look at the code.</span></li></ol>
+        <p class="case-note">Asking a person about one input to choose between programs is not new. <a href="https://arxiv.org/abs/2208.05950">TiCoder</a> did it before.</p>
       </div>
     </section>
-    <section class="case-sec" aria-labelledby="h-3">
-      <div class="case-side"><p class="case-num">03</p><h2 id="h-3">Three tries, two rejected</h2></div>
+    <section class="case-sec" aria-labelledby="h-8">
+      <div class="case-side"><p class="case-num">05</p><h2 id="h-8">The result</h2></div>
       <div class="case-body">
-        <p class="case-big">Practice helped once. After that, more of the same lessons did not.</p>
+        <p class="case-big">300 new bugs, with the rules fixed in advance. Of the 74 wrong fixes, 7 still get through.</p><p>If you trust the first green fix, 74 of 266 are wrong. Of the fixes that this check approves, 7 of 144 are wrong. The margin runs from 17 to 29 points fewer, so luck is an unlikely explanation. For the other 34 bugs no attempt passed the test.</p><ul class="case-nums" style="--n:4"><li data-reveal><b>67 of 74</b><span>wrong first fixes no longer get through</span></li><li data-reveal><b>5%</b><span>of the approved fixes is wrong, down from 28%</span></li><li data-reveal><b>122</b><span>of 266 bugs still need a person to read the code</span></li><li data-reveal><b>€0</b><span>spent: everything ran on one laptop</span></li></ul><p class="case-note">The person in this exam was played by the working code, so every answer was right. And with the same amount of reading, the doubt meter came close: 5.9% wrong. So this shows that the check beats trusting a green test, not that it beats the meter.</p>
+      </div>
+    </section>
+    <section class="case-sec" aria-labelledby="h-4">
+      <div class="case-side"><p class="case-num">06</p><h2 id="h-4">What I tried first</h2></div>
+      <div class="case-body">
+        <p class="case-big">My first idea was a doubt meter and extra training. It helped a little, but I could not prove it.</p>
+        <ol class="case-steps" style="--n:5"><li data-reveal><span class="s-when">683 bugs</span><b>Fix</b><span>A small AI sees broken code, a description and one failing test. Many other tests stay hidden from it.</span></li><li data-reveal><span class="s-when">After each fix</span><b>Doubt</b><span>A meter estimates the chance that a green fix is truly right, so a person only checks the doubtful ones.</span></li><li data-reveal><span class="s-when">Three rounds</span><b>Practise</b><span>Fixes that pass every hidden test become lessons for the next version of the AI.</span></li><li data-reveal><span class="s-when">After each round</span><b>Pass the gate</b><span>A new version only stays when it is demonstrably better on 98 bugs it never practised on.</span></li><li class="s-owner" data-reveal><span class="s-when">Once</span><b>First exam</b><span>128 bugs nobody touched before, with the rules written down in advance.</span></li></ol>
+        <h3 class="case-h3">Three tries, two rejected</h3>
+        <p>Practice helped once. After that, more of the same lessons did not.</p>
         <table class="rounds"><caption class="sr">Share of attempts that were truly right on the 98 gate bugs</caption>
           <thead><tr><th scope="col">Version</th><th scope="col">Truly right</th><th scope="col">Decision</th></tr></thead>
           <tbody>
@@ -107,24 +135,20 @@
             <tr><th scope="row">Round 3</th><td><span class="r-bar" style="--v:51.3"></span>51.3%</td><td>Rejected</td></tr>
           </tbody></table>
         <p>The limit of three was agreed before the first round. Otherwise you can keep trying until a version gets lucky.</p>
-      </div>
-    </section>
-    <section class="case-sec" aria-labelledby="h-4">
-      <div class="case-side"><p class="case-num">04</p><h2 id="h-4">What the exam said</h2></div>
-      <div class="case-body">
-        <p class="case-big">On new bugs the gain was smaller, and no longer certain.</p><p>The AI went from 55.3% to 59.4% right. The margin runs from 0.5 points worse to 8.7 points better, so luck is still a possible explanation. For the meter the same holds: fewer wrong fixes slipped through, but not enough to be sure.</p><ul class="case-nums" style="--n:4"><li data-reveal><b>+4.1</b><span>points more right fixes, not proven</span></li><li data-reveal><b>+3.4</b><span>points fewer wrong fixes let through when a person checks one in five, not proven</span></li><li data-reveal><b>2,048</b><span>exam attempts judged twice, not one verdict changed</span></li><li data-reveal><b>€0</b><span>spent: everything ran on one laptop</span></li></ul><p class="case-note">The same training, repeated twice from the start, gained 1.6 and 3.9 points. Also not proven. All recorded attempts are in the repository, with a script that recomputes the results in a few seconds.</p>
+        <h3 class="case-h3">What the first exam said</h3>
+        <p>On new bugs the gain was smaller, and no longer certain. The AI went from 55.3% to 59.4% right. The margin runs from 0.5 points worse to 8.7 points better, so luck is still a possible explanation. For the meter the same holds: fewer wrong fixes slipped through, but not enough to be sure.</p><ul class="case-nums" style="--n:3"><li data-reveal><b>+4.1</b><span>points more right fixes, not proven</span></li><li data-reveal><b>+3.4</b><span>points fewer wrong fixes let through when a person checks one in five, not proven</span></li><li data-reveal><b>2,048</b><span>attempts in this exam judged twice, not one verdict changed</span></li></ul><p class="case-note">The same training, repeated twice from the start, gained 1.6 and 3.9 points. Also not proven. All recorded attempts are in the repository, with a script that recomputes the results in a few seconds.</p>
       </div>
     </section>
     <section class="case-sec" aria-labelledby="h-5">
-      <div class="case-side"><p class="case-num">05</p><h2 id="h-5">Lessons</h2></div>
+      <div class="case-side"><p class="case-num">07</p><h2 id="h-5">Lessons</h2></div>
       <div class="case-body">
-        <ul class="case-rules"><li data-reveal>A green test is a start, not an answer. Keep tests the AI has never seen.</li><li data-reveal>Fix the rules before you see the result. Changing them afterwards makes any number look good.</li><li data-reveal>Reading the numbers inside the model added nothing I could prove. Simple signals, such as how sure it was of each word, did about as well.</li><li data-reveal>128 bugs are too few to prove a gain of a few points. A real but small effect would look just like this.</li><li data-reveal>The bugs are small and made on purpose, in short Python functions. This says little about large codebases.</li></ul>
+        <ul class="case-rules"><li data-reveal>A green test is a start, not an answer. Keep tests the AI has never seen.</li><li data-reveal>Fix the rules before you see the result. Changing them afterwards makes any number look good.</li><li data-reveal>Reading the numbers inside the model added nothing I could prove. Simple signals, such as how sure it was of each word, did about as well.</li><li data-reveal>One idea that fails is not the end. The next one got new exercises and new rules, because the first exam was used up.</li><li data-reveal>The bugs are small and made on purpose, in short Python functions. This says little about large codebases.</li></ul>
       </div>
     </section>
     <section class="case-sec" aria-labelledby="h-6">
-      <div class="case-side"><p class="case-num">06</p><h2 id="h-6">Tech and my role</h2></div>
+      <div class="case-side"><p class="case-num">08</p><h2 id="h-6">Tech and my role</h2></div>
       <div class="case-body">
-        <p class="case-big">I chose the question, set the limits and decided when the exam could open. AI coding tools wrote the code.</p><dl class="case-tech"><div data-reveal><dt>Model</dt><dd>Qwen3.5-2B on an Apple M1 laptop with PyTorch. Training with a LoRA adapter written from scratch.</dd></div><div data-reveal><dt>Doubt meter</dt><dd>Logistic regression on hidden states and simple signals, trained and calibrated on separate groups of bugs.</dd></div><div data-reveal><dt>Measuring</dt><dd>Five groups of exercises that never overlap, a bootstrap over exercises, and a separate script that recomputes the results.</dd></div><div data-reveal><dt>Safety</dt><dd>Code from the AI runs in a macOS sandbox without network or access to personal files.</dd></div></dl><ul class="tags case-tags" aria-label="Skills this shows"><li>LLM evaluation</li><li>Fine-tuning (LoRA)</li><li>PyTorch</li><li>Experiment design</li><li>Honest reporting</li></ul>
+        <p class="case-big">I chose the question, set the limits and decided when each exam could open. AI coding tools wrote the code.</p><dl class="case-tech"><div data-reveal><dt>Model</dt><dd>Qwen3.5-2B on an Apple M1 laptop with PyTorch. Training with a LoRA adapter written from scratch.</dd></div><div data-reveal><dt>Cross-check</dt><dd>New inputs made from one test, every fix run on all of them, and one question where they split most evenly.</dd></div><div data-reveal><dt>Doubt meter</dt><dd>Logistic regression on hidden states and simple signals, trained and calibrated on separate groups of bugs.</dd></div><div data-reveal><dt>Measuring</dt><dd>Five groups of exercises that never overlap, a bootstrap over exercises, and a separate script that recomputes the results.</dd></div><div data-reveal><dt>Safety</dt><dd>Code from the AI runs in a macOS sandbox without network or access to personal files.</dd></div></dl><ul class="tags case-tags" aria-label="Skills this shows"><li>LLM evaluation</li><li>Fine-tuning (LoRA)</li><li>PyTorch</li><li>Experiment design</li><li>Honest reporting</li></ul>
       </div>
     </section>
 
